@@ -1,0 +1,65 @@
+site_name: Hyperetail - Formazione Configurazione
+site_url: https://github.com/custom-spa/hyperetail-training.git
+site_author: Custom S.p.A.
+
+theme:
+  name: material
+  logo: assets/icons/logo.png
+  favicon: assets/icons/favicon.png
+  language: it
+  features:
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.preview
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.path
+    - navigation.sections
+    - navigation.prune
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - search.share
+    - navigation.footer
+  palette:
+    primary: blue grey
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+plugins:
+  - search
+  - tags
+
+copyright: Copyright Custom S.p.A 2026
+
+nav:
+  - Home: index.md
+  - Accesso e postazioni di lavoro:
+      - Codici di accesso e pagine operatore: 01-accesso-operatori-pagine-vendita.md
+  - Configurazione anagrafiche:
+      - Reparti e aliquote IVA: 02-reparti-e-iva.md
+      - Anagrafica articoli: 04-anagrafica-articoli.md
+      - Anagrafica clienti e listini: 05-anagrafica-clienti.md
+  - Modulo ristorazione:
+      - Portate, bevande e menù: 03-ristorazione-e-menu.md
+      - Gestione sale e tavoli: 08-sale-e-tavoli.md
+      - Stampanti comande e magazzino: 09-stampanti-comande-magazzino.md
+      - Set ingredienti e gruppi di composizione: 11-set-ingredienti-gruppi.md
+      - Toast a composizione libera: 12-toast-composizione-libera.md
+  - Parametri e configurazione cassa:
+      - Parametri generali e di barriera: 06-parametri-generali-barriera.md
+      - Configurazione registratore telematico: 10-configurazione-registratore-cassa.md
+      - Asporto e stampanti (Hyperetail.ini): 13-asporto-stampanti-ini.md
+      - Personalizzazione schermata di vendita: 14-personalizzazione-schermata-vendita.md
+  - Strumenti e moduli:
+      - Hyperside e download moduli: 07-moduli-hyperside.md
+      - Trasferimento configurazione al cliente: 15-trasferimento-configurazione.md

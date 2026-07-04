@@ -1,0 +1,1892 @@
+1
+00:00:02,240 --> 00:00:11,320
+Si avvia, hai dei codici di accesso che sono quelli che ti portano direttamente sulla schermata di vendita e quelli che ti portano in fase di configurazione tutti noi.
+
+2
+00:00:12,280 --> 00:00:21,000
+Partiamo a proprio da questo, l'operatore che ha la sua password di accesso viene associato a una pagina di lavoro.
+
+3
+00:00:21,280 --> 00:00:24,960
+Anche questa qua di amministrazione è una pagina di lavoro.
+
+4
+00:00:25,280 --> 00:00:31,920
+Infatti io faccio il doppio tasto destro del mouse, vedo che sono in grado anche di modificare questa pagina stessa delle funzioni.
+
+5
+00:00:32,640 --> 00:00:36,400
+Che cos'è che determina l'associazione della pagina all'operatore?
+
+6
+00:00:36,880 --> 00:00:44,680
+Lo incontriamo nelle configurazioni generali, negli operatori che negli operatori ho l'amministratore.
+
+7
+00:00:45,680 --> 00:00:54,960
+Che gli è stato detto chiaramente che può fare tutto, che come vedrai ha tutte le funzioni abilitate sia in ristorazione che nelle funzioni speciali.
+
+8
+00:00:54,960 --> 00:01:00,920
+Ma gli è stato detto che la pagina che deve utilizzare come pagina di ingresso è questa qua di amministrazione.
+
+9
+00:01:02,400 --> 00:01:05,600
+Se va e quindi c'ha la password tutti i 9 segnata qua sopra.
+
+10
+00:01:06,000 --> 00:01:11,160
+Se io vado a vedere l'operatore uno invece gli è stata associata.
+
+11
+00:01:12,880 --> 00:01:29,720
+La pagina base, quindi è una pagina diversa, una pagina in vendita che tu hai visto quando siamo entrati E1234E5 le pagine appunto, io li posso non solo personalizzare direttamente sul software, ma posso anche personalizzare su altri software.
+
+12
+00:01:29,760 --> 00:01:39,600
+Poi me le esporto e me le posso importare, diciamo a piacimento in base alle installazioni che faccio un esempio adesso io diciamo sul tuo PC.
+
+13
+00:01:39,920 --> 00:01:46,720
+Ti passo una schermata di vendita già fatta, tipo quello che stavo utilizzando io assimilare.
+
+14
+00:01:47,280 --> 00:01:50,280
+Quindi adesso sto andando nella cartella hyper retail.
+
+15
+00:01:50,800 --> 00:01:56,759
+Sto creando una cartella perché questo fa parte della personalizzazione che si chiama modelli pagina.
+
+16
+00:01:57,200 --> 00:02:06,520
+La chiamo io pagine per comodità all'interno di questa di questa cartella.
+
+17
+00:02:06,520 --> 00:02:08,800
+Adesso vado a prendermi una.
+
+18
+00:02:09,080 --> 00:02:15,680
+Vediamo se riesco a beccarla qua a vedere una schermata di vendita e di qua c'è un paio di schermate di vendita.
+
+19
+00:02:16,160 --> 00:02:22,000
+Ti posso mettere ad esempio questa qua, così le vediamo tutte e due.
+
+20
+00:02:22,720 --> 00:02:23,840
+E questa qua dai.
+
+21
+00:02:24,920 --> 00:02:27,079
+E pure questa te ne sto passando un paio.
+
+22
+00:02:28,120 --> 00:02:28,960
+OK.
+
+23
+00:02:31,120 --> 00:02:35,680
+Io adesso ti ho passato nella cartella, adesso come faccio ad ad aggiungere nel software?
+
+24
+00:02:35,920 --> 00:02:36,640
+Ce l'hai lì?
+
+25
+00:02:37,200 --> 00:02:40,760
+Sempre in fase di configurazione vado in pagine POS.
+
+26
+00:02:44,000 --> 00:02:49,800
+Vedi qua vedi le pagine in realtà che questa è la pagina dove stiamo praticamente dentro la pagina di amministratore.
+
+27
+00:02:49,800 --> 00:02:57,920
+Questa è la pagina che è partita all'inizio quando sei andato a vedere il programma a questo in queste pagine vado ad aggiungerne delle altre, quindi faccio aggiungi.
+
+28
+00:03:00,880 --> 00:03:10,480
+Chiaramente potrei disegnarla da capo, ma è un non ne vale la pena che abbiamo delle strutture già fatte, quindi me la vado a prendere da file.
+
+29
+00:03:12,320 --> 00:03:24,640
+Vado nella cartella e per retail dove io precedentemente ti ho passato i modelli di pagine e ci clicco sulla prima, tanto poi me le importa tutte quante, no?
+
+30
+00:03:26,520 --> 00:03:28,520
+Copia OK, apro.
+
+31
+00:03:29,360 --> 00:03:33,040
+Ecco qua, vedi questo come è sulla con la tastiera di sinistra e la incollo.
+
+32
+00:03:34,880 --> 00:03:36,000
+E faccio OK.
+
+33
+00:03:38,160 --> 00:03:45,560
+Aggiungo un'altra pagina perché si parte da si può partire da una di queste schermate e poi procedere con la con una personalizzazione.
+
+34
+00:03:46,920 --> 00:03:59,560
+Mi vendo questa qua che è più minimal, Apri e aggiungo pure l'altra che ti ho passato.
+
+35
+00:04:14,800 --> 00:04:25,040
+Ecco fatto, ti ho ti ho aggiunto un paio di schermate, ma a seconda anche della ovviamente schemi possono essere anche in verticale.
+
+36
+00:04:25,920 --> 00:04:36,440
+Adesso torniamo sopra sugli operatori, vado sull'operatore uno e ti guarda non utilizzare più la pagina base che è quella là insomma generica.
+
+37
+00:04:36,440 --> 00:04:38,400
+Mi trovo le pagine che ho importato io, vedi?
+
+38
+00:04:39,680 --> 00:04:43,120
+Sì, e quindi mi provo ad associare a questa pagina qui e partiremo da questa qui.
+
+39
+00:04:44,080 --> 00:04:51,360
+Quindi questa, diciamo, è la parte proprio iniziale, cioè vado a definire la pagina di lavoro.
+
+40
+00:04:52,080 --> 00:05:02,960
+Adesso invece anche un po' il software ci guida in che cosa dobbiamo configurare affinché poi otteniamo il risultato che abbiamo visto prima sulla demo mia.
+
+41
+00:05:04,480 --> 00:05:10,560
+Quindi come prima cosa vado a definire le parti di default, abbiamo il reparto 1, 2 e tre che sono le varie aliquote IVA.
+
+42
+00:05:10,960 --> 00:05:19,680
+Io in genere uso questa metodologia in questi reparti qua comunque li lascio anche se non verranno mai attivati perché sono reparti generici, no?
+
+43
+00:05:20,080 --> 00:05:27,640
+E parto con la personalizzazione dei reparti per il cliente, partendo per esempio dalla dal reparto adesso dal reparto 10.
+
+44
+00:05:28,480 --> 00:05:32,280
+Lascio un paio di reparti perché lascio un paio di reparti per comodità.
+
+45
+00:05:32,720 --> 00:05:42,680
+Perché ci sono delle configurazioni in cui quei reparti si associano in automatico, per esempio, se parliamo del mondo dei tabacchi, si creerà il reparto quattro, il reparto 5 che sono.
+
+46
+00:05:43,680 --> 00:05:56,880
+Tabacchi e gratta e vinci: se andiamo sulle sulla parte della diciamo degli ottici, per esempio, perché anche questo gestisce il software, si crea il reparto sei che è collegato alle al tipo di spesa sanitaria e così via.
+
+47
+00:05:56,880 --> 00:06:09,360
+Quindi, in genere, quando vado a personalizzare, tanto verranno visualizzate solo i reparti che deciderò io sulla schermata di vendita, parto da 10 e se è un ristorante adesso possiamo fare l'esempio di questo tuo cliente specifico, per esempio, no?
+
+48
+00:06:09,840 --> 00:06:15,760
+Quindi non so che cosa vende, cioè se è proprio un ristorante classico, se ristorante, panini, toast, fa colazione.
+
+49
+00:06:16,480 --> 00:06:26,680
+Ok, allora si, allora si parte, no dal dal dal reparto panini, OK, gli mettiamo l'aliquota IVA di riferimento, il 10%.
+
+50
+00:06:28,560 --> 00:06:44,880
+L'IVA, se il registratore di cassa è un nostro, è custom, già è associata, già è associata perché noi abbiamo abbiamo le tabelle IVA, diciamo in maniera speculare sulla cassa e sul software.
+
+51
+00:06:45,360 --> 00:06:49,480
+Quindi se qua metti l'iquota del 10% va sul 10% del registratore di cassa.
+
+52
+00:06:50,720 --> 00:06:57,720
+Poi un'altra, un'altra reparto che faccia vedi, mi ha proposto direttamente 11 come codice perché sta andando avanti, non so.
+
+53
+00:06:58,159 --> 00:07:03,720
+Sfiziose vie, non so se le vende, mo lo metto lì, poi l'andrei a modificare, no?
+
+54
+00:07:03,760 --> 00:07:16,240
+Lei mi ha proprio scritto sfizi e praticamente son le aggiunte per costruire il panino, quindi allora sì, vabbè, quelli sono poi sono gli ingredienti che adesso poi andiamo a vedere, no?
+
+55
+00:07:17,360 --> 00:07:31,160
+Il reparto sfizi e intendo che so, le patatine, le patatine fritte, le patatine, OK, poi non so se avrà altri reparti OO quant'altro.
+
+56
+00:07:31,440 --> 00:07:35,920
+4 o 5 poi c'è tipo toast, però toast.
+
+57
+00:07:35,920 --> 00:07:39,840
+Sempre 10 OK.
+
+58
+00:07:40,960 --> 00:07:47,720
+Li lasci configurato il Flag è IVA ECR che così come diceva Pasquale accoppia quella di Custom.
+
+59
+00:07:49,080 --> 00:07:49,880
+Perfetto.
+
+60
+00:07:50,320 --> 00:08:09,840
+Poi sempre questo per un fatto di ma tuo di logica io faccio così perché li vedo meglio poi in articolo qua nell'elenco se posso partire perché non è che devo seguire per forza i codici che mi dà il software, quindi posso partire anche da 20, vedi lo cambio e faccio per esempio bibite.
+
+61
+00:08:12,000 --> 00:08:19,840
+Allora qua mettiamo al 10% perché immagino che somministrazione c'è anche la possibilità di gestire la liquidità della differenza in asporto.
+
+62
+00:08:19,840 --> 00:08:20,920
+Poi questo lo vediamo.
+
+63
+00:08:21,360 --> 00:08:26,520
+Aggiungo, non so se per vende le birre, adesso sto sto mettendo.
+
+64
+00:08:26,960 --> 00:08:35,000
+Dei Degli articoli qua aa caso, quindi ho messo bibite, birre, non so se devo mettere lì, non so, non so adesso che cosa vende.
+
+65
+00:08:35,840 --> 00:08:45,000
+Arrivo a un certo punto, faccio un reparto 30 varie e si butta dentro tutto quello che non gli viene in mente.
+
+66
+00:08:45,000 --> 00:08:47,920
+Ecco qua e qua gli ho dato la matrice dei reparti.
+
+67
+00:08:47,920 --> 00:08:52,400
+Vede, abbiamo fatto panini, schizzi, dost, bibite e birre e varie.
+
+68
+00:08:53,200 --> 00:08:54,920
+Perché mi sto soffermando un attimo qua?
+
+69
+00:08:54,920 --> 00:09:10,080
+Perché, come hai visto prima, io ho preso la comanda in una doppia modalità direttamente dalla cassa, oppure sono entrato dentro al tavolo dove si è aperto quel menù che poi ho preso le ho fatto tutte il lavoro, tutte le composizioni.
+
+70
+00:09:10,600 --> 00:09:14,240
+Per arrivare a fare questo dobbiamo costruire appunto quel menù.
+
+71
+00:09:14,560 --> 00:09:19,640
+Infatti, non a caso abbiamo le configurazioni generali che trovi qua.
+
+72
+00:09:20,640 --> 00:09:23,160
+E poi troviamo le configurazioni di ristorazione.
+
+73
+00:09:23,160 --> 00:09:37,280
+Vedi questo passaggio che ti faccio vedere nel che lo abbiamo superato con, diciamo, la ristorazione nuova che poi vedrai nei prossimi mesi.
+
+74
+00:09:38,000 --> 00:09:46,640
+Nella versione classica è essenziale perché ci consente una volta di fare questo accoppiamento e di procedere in maniera normale nella creazione degli articoli.
+
+75
+00:09:47,040 --> 00:09:54,520
+Quindi ti torno a ripetere, nella parte delle parti ho fatto sfizzi, toast, bibite, birre e varie ovviamente e panini.
+
+76
+00:09:57,520 --> 00:10:07,440
+Vado nella parte di ristorazione e mi vado a definire le portate e tipo di bevande, perché le portate e tipo di bevanda in ristorazione come se fossero elevati.
+
+77
+00:10:07,920 --> 00:10:13,840
+Quindi io non devo far altro che clonare gli stessi reparti che ho fatto di là e connetterli, agganciarli.
+
+78
+00:10:14,240 --> 00:10:20,560
+Quel software di default ti propone tutto ciò che può fa parte del mondo della ristorazione, vedi?
+
+79
+00:10:21,840 --> 00:10:32,320
+Ma queste sono delle proposte che escono nella versione, diciamo nel database base, ma se non mi serve tu li vai a cancellare, cioè ti vai un po' aa semplificare.
+
+80
+00:10:32,720 --> 00:10:40,280
+Perché qui c'è c'è anche la postazione di stampe di riferimento che poi vediamo nel corso della configurazione.
+
+81
+00:10:40,640 --> 00:10:46,480
+Quindi a me tutti questi piatti, cioè tutte queste configurazioni, non mi servono, vedi le sto cancellando tutte.
+
+82
+00:10:49,120 --> 00:10:59,760
+Perché adesso qui andrò a fare le stesse cose che abbiamo fatto nelle parti, quindi ovviamente mi trovo già panini e quindi quello lì me lo conserverò, vedi già c'ho pure toast.
+
+83
+00:11:15,680 --> 00:11:17,040
+Allora abbiamo panini.
+
+84
+00:11:19,480 --> 00:11:23,520
+Clicco due volte sopra qua che posso modificarlo, quindi questo qua lo chiamiamo sfitti.
+
+85
+00:11:25,680 --> 00:11:29,280
+Poi dopo gli facciamo il collegamento, questo lo eliminiamo.
+
+86
+00:11:38,080 --> 00:11:42,560
+Ecco, per esempio non abbiamo messo dolce, non so se lui ritratta comunque per il momento togli almeno.
+
+87
+00:11:43,440 --> 00:11:46,480
+Si crea, non è non siamo vincolati.
+
+88
+00:11:59,510 --> 00:12:05,510
+E ha un menù molto semplice, questo quindi è facile da configurare, quindi abbiamo fatto bibite, queste ci sono sicuramente.
+
+89
+00:12:17,330 --> 00:12:22,130
+OK, adesso abbiamo panini, sfizi, toastoli, bibite e birre.
+
+90
+00:12:22,570 --> 00:12:27,330
+Mi sembra che te l'abbiamo fatto solo varie, quindi aggiungo portate e faccio varie.
+
+91
+00:12:29,360 --> 00:12:42,240
+Ok, allora a questo punto controllo se questi reparti che c'ho qua, quindi portate e tipi bevande, corrispondono esattamente con i reparti che c'ho da quest'altra parte e mi sembra di sì.
+
+92
+00:12:44,000 --> 00:12:59,120
+Quindi posso fare la connessione, li posso collegare, infatti clicco su panini, vado qua nel menù a tendina portate e tipi bevande, vedi e aggancio i panini ai panini, poi aggancio gli sfizi agli sfizi.
+
+93
+00:13:00,960 --> 00:13:25,830
+Poi aggancio il toast al toast toast, poi si scrive toast, OK, bibite alle bibite, il re pari è vario.
+
+94
+00:13:26,870 --> 00:13:32,950
+Quindi qua ho fatto la prima, diciamo corrispondenza nella ristorazione è la stessa cosa.
+
+95
+00:13:33,760 --> 00:13:52,960
+Quindi vado su panini, allora qua vedi mi dice reparto tavoli, quindi lo collego su paniniallaaquesto.se il cliente gestisce anche l'asporto dove l'aliquota IVA su alcuni articoli cambia perché va al 22%, lo gestisci qua.
+
+96
+00:13:52,960 --> 00:13:54,880
+Ecco perché ho lasciato quei tre reparti liberi.
+
+97
+00:13:54,880 --> 00:14:00,360
+Sì, non so se mi sono spiegato, in genere questa cosa non te la fa fare nessuno.
+
+98
+00:14:00,840 --> 00:14:10,240
+Quindi che sia sporto, cioè io ti dico quello che dovrebbe essere, poi in fase di configurazione ti chiederanno no, butta tutto a al 10%, no?
+
+99
+00:14:10,800 --> 00:14:11,040
+Certo.
+
+100
+00:14:11,040 --> 00:14:17,840
+E magari magari si vanno a spostare solo le birre, per esempio al 22% perché per far vedere che movimentano qualcosa al 21%.
+
+101
+00:14:19,040 --> 00:14:26,800
+Quindi qua e al quindi qua abbiamo sfizi, vedi che al momento non sto toccando la stampante dei comandi perché non ci siamo arrivati ancora.
+
+102
+00:14:30,640 --> 00:14:32,680
+Ghost, Ghost varie.
+
+103
+00:14:52,340 --> 00:15:02,660
+Intanto che Pasquale Fano, questo qui Giuseppe è propedeutico nella ristorazione, andare ad abbinare appunto la parte dei reparti, quella della ristorazione.
+
+104
+00:15:03,680 --> 00:15:09,240
+Perché è giusto partire in questo modo qui per avere tutto allineato.
+
+105
+00:15:10,400 --> 00:15:15,960
+Poi nella fase, cosa che nel retail non c'è, OK, però nella ristorazione ha questa particolarità.
+
+106
+00:15:15,960 --> 00:15:24,400
+Quando ti dicevo sì, vediamolo, perché la ristorazione ha qualche piccola particolarità diversa che hai capito questa fase di associazione?
+
+107
+00:15:24,400 --> 00:15:31,440
+No, è l'unica differenza grande che si ha con bravo, con il retail è l'unica differenza.
+
+108
+00:15:32,280 --> 00:15:37,720
+È una differente importante perché è importante nella parte della ristorazione.
+
+109
+00:15:37,720 --> 00:15:40,720
+Fatto questo lavoro mi consente di costruire il menù.
+
+110
+00:15:40,720 --> 00:16:00,080
+Il menù è quello che poi va sul palmare, quello che abbiamo visto prima, infatti faccio menù, faccio configura, vedi questo adesso devo andare a fare quel lavoro che hai visto poi sul mio PC dopo e quindi vado a creare appunto queste macro categorie con gli abbinamenti, quindi posso eliminare tutto e ripartire da zero ovviamente.
+
+111
+00:16:01,360 --> 00:16:07,840
+E dico, aggiungiamo la prima parte di menu, quindi il primo menu e sono i panini, lo butto di qua, lo chiamo panini.
+
+112
+00:16:19,580 --> 00:16:36,900
+OK, poi aggiungiamo e si è creato il primo, il primo bottone, chiamiamolo così, poi facciamo gli sfizi e me lo butto di qua, poi facciamo i toast.
+
+113
+00:16:52,600 --> 00:17:15,819
+Facciamo i vari e bibite e le birre.
+
+114
+00:17:17,020 --> 00:17:28,339
+Allora il massimo di categorie che puoi fare sono 8, però siccome puoi puoi fare anche le sottocategorie, quindi 8 e 8 sono 64, quindi sono più che sufficienti in ristorazione.
+
+115
+00:17:28,880 --> 00:17:44,680
+Adesso vedo abbiamo fatto dei tassi diretti, devi andare a controllare anche il nome abbreviato perché se precedente vedi per esempio se precedentemente io avevo cancellato ha conservato il nome abbreviato della sessione che avevo cancellato precedentemente.
+
+116
+00:17:44,680 --> 00:17:51,680
+Quindi qua tosto va bene varie bibite e birre.
+
+117
+00:17:51,680 --> 00:17:54,600
+OK, perfetto, adesso è fatto il menù.
+
+118
+00:17:55,680 --> 00:18:08,400
+Abbiamo tutto quello che ci serve per procedere alla configurazione degli articoli in questo momento, quindi a questo punto posso, diciamo, uscire dalla parte di ristorazione, entrare nella parte generica, la parte generica.
+
+119
+00:18:09,240 --> 00:18:13,360
+È quella che comunque è in comune a tutti, come diceva prima Ivan.
+
+120
+00:18:13,840 --> 00:18:28,080
+Quindi il retail, taglie e colori, bilance collegate fanno riferimento tutti alla configurazione retail, poi ogni verticalizzazione c'ha le sue peculiarità.
+
+121
+00:18:28,720 --> 00:18:39,400
+Quindi io preferisco, diciamo, spiegarti il software dalla parte delle configurazioni generali, perché in questo momento ti sto spiegando il software per tutte le attività, non solo per la ristorazione.
+
+122
+00:18:40,480 --> 00:18:48,640
+Quindi abbiamo fatto i reparti, quindi se non avessimo avuto la ristorazione, diciamo, immagino che io da reparti starei passando già oltre, no?
+
+123
+00:18:50,240 --> 00:18:53,880
+Allora, quindi abbiamo abbiamo fatto i reparti a questo punto.
+
+124
+00:18:54,400 --> 00:19:01,200
+Posso fare anche un articolo già collegato al reparto e infatti qua il software mi trovo con un'anagrifica anagrafica articoli.
+
+125
+00:19:01,760 --> 00:19:11,080
+Ti faccio notare che in questa parte qua esiste un'anagrafica, diciamo che io chiamo semplificata, c'è un inserimento degli articoli semplificato, non esteso.
+
+126
+00:19:11,440 --> 00:19:22,000
+Infatti se io faccio nuovo mi si apre questa schermata e posso scrivere adesso per esempio panino classico.
+
+127
+00:19:24,800 --> 00:19:33,400
+Gli mette il reparto di riferimento, in questo caso panini, e gli mette il prezzo di vendita, per esempio 11 €.
+
+128
+00:19:33,400 --> 00:19:42,920
+Allora a questo punto posso associare anche un'immagine e ti vado a cliccare qua in questo quadro qua grigio.
+
+129
+00:19:44,560 --> 00:19:50,720
+Il software già nella nella cartella delle gallerie immagini ha una serie di immagini.
+
+130
+00:19:51,120 --> 00:19:52,640
+Che tu potresti associare.
+
+131
+00:19:52,640 --> 00:20:00,480
+Nulla toglie il fatto che tu puoi andare in questa cartella e fare proprio fisicamente fare le foto del panino proprio del cliente.
+
+132
+00:20:00,480 --> 00:20:11,000
+Adesso mo io prendo un panino qualsiasi, oppure allora quelle le immagini sono belle da far vedere in una demo, ma servono a poco in fase di lavoro perché lo confondono.
+
+133
+00:20:11,000 --> 00:20:16,720
+Lo so, è meglio vedere una bella scritta dentro il tasto bella chiara che panino è che le immagini però.
+
+134
+00:20:16,920 --> 00:20:24,240
+È una cosa che diciamo in fase di demo di configurazione piace perché la per questo la faccio, la faccio, te l'ho fatto vedere, no?
+
+135
+00:20:24,480 --> 00:20:33,520
+Però se dovessi fare io la configurazione io le immagini non le metterei mai perché è solamente un casino per chi deve poi cliccarci sugli articoli.
+
+136
+00:20:35,600 --> 00:20:39,640
+Il software era un'unica matrice univoca che non è il codice interno.
+
+137
+00:20:39,640 --> 00:20:44,880
+Infatti vedi, io l'ho ho messo, non l'ho messo in alto a sinistra, ma è il barcode.
+
+138
+00:20:45,280 --> 00:20:49,000
+Cioè, il barcode è un ean di riferimento univoco che mi identifica l'articolo.
+
+139
+00:20:49,000 --> 00:20:51,600
+Ovviamente tu dici, ma che senso ha il barcode su un panino?
+
+140
+00:20:51,920 --> 00:20:53,960
+Ha senso perché noi lo andiamo a definire.
+
+141
+00:20:53,960 --> 00:21:00,360
+Poi col col tempo capirai come chiave principale della che ci lega al prodotto.
+
+142
+00:21:00,960 --> 00:21:08,640
+Ecco perché vedi questa bacchetta magica, perché per gli articoli in cui non hanno ean il software lo genera in automatico.
+
+143
+00:21:08,960 --> 00:21:13,160
+Quindi io posso cliccare su questa bacchetta magica e programmarmi genera auto ean.
+
+144
+00:21:13,600 --> 00:21:26,280
+E non lo sto facendo adesso perché ti faccio vedere che se mi dimentico nel momento che faccio OK il programma vedi te lo dice, Guarda, devi inserire la tua e sì e quindi fa tutto da solo, inserito OK, faccio OK.
+
+145
+00:21:27,200 --> 00:21:39,120
+Adesso io rientro un attimo in questa schermata e quindi mi vado a richiamare il panino classico per farti vedere che senso ha avuto il collegamento che noi abbiamo fatto.
+
+146
+00:21:39,600 --> 00:21:41,320
+Vedi in alto c'ho prodotto.
+
+147
+00:21:42,320 --> 00:21:59,960
+Ok, io lì ristorazione non ci sono andato proprio perché se io adesso clicco su ristorazione, siccome io precedentemente ho fatto la ho agganciato la diciamo la pietanza, il reparto alla al tipo di pietanza e bevande da parte di.
+
+148
+00:22:00,040 --> 00:22:02,880
+ristorazione, lui già viene agganciato, vede, ha messo panino panino.
+
+149
+00:22:04,240 --> 00:22:11,680
+Se io non avessi fatto quel collegamento, ogni articolo che andava a creare gli dovevo dire in quale sessione della ristorazione andava.
+
+150
+00:22:12,120 --> 00:22:21,000
+Non so se mi sono spiegato, quindi in questo caso quando doveva creare articoli sto creando solo di qua, perché li creo di qua.
+
+151
+00:22:21,040 --> 00:22:27,360
+Facciamo un piccolo passo indietro, perché nella ristorazione ciò che ho fatto, pietanze e bevande,
+
+152
+00:22:28,080 --> 00:22:40,120
+Mi trovo l'articolo creato anche da questa parte qua, perché in realtà l'articolo è un unico, vedi panino classico, perché qui avrà tutte quelle peculiarità di ristorazione che ci consentiranno poi di costruire il panino.
+
+153
+00:22:40,120 --> 00:22:41,960
+Fallo tu che ti serve a questo cliente.
+
+154
+00:22:43,080 --> 00:22:54,880
+Quindi ritorniamo un'altra volta nelle nelle generali, quindi qua abbiamo la schermata semplificata, quindi faccio un nuovo articolo, per esempio facciamo Coca-Cola, OK?
+
+155
+00:22:55,640 --> 00:23:07,400
+Ci mettiamo bibite, ci metto il prezzo, 3 €, mi metto l'auto e ti posso anche in questo caso posso mettere l'immagine.
+
+156
+00:23:12,480 --> 00:23:21,080
+Ok, abbiamo creato l'articolo, proseguiamo, poi ti faccio vedere che il programma, che cosa ci chiederà.
+
+157
+00:23:21,520 --> 00:23:26,520
+Gli operatori ci siamo entrati proprio all'inizio, è stata la prima cosa che siamo entrati.
+
+158
+00:23:26,520 --> 00:23:35,680
+No, abbiamo qui andiamo a definire chi opererà sulla sulla cassa, quindi non è che l'operatore è uno solo e gli operatori potrebbero avere anche delle schermate di vendita diverse.
+
+159
+00:23:36,120 --> 00:23:52,990
+Posso aggiungere un nuovo operatore, quindi faccio aggiungo, chiamo Ivan, li metto tutti e due come password e gli metto la stessa schermata di vendita.
+
+160
+00:23:53,440 --> 00:24:03,120
+Poi qua gli do delle limitazioni: imposta prezzi, non gli faccio impostare i prezzi, non gli faccio aggiungere i prodotti, lo sto limitando, vedi?
+
+161
+00:24:04,040 --> 00:24:10,280
+OK, elimina battuta e modifica quantità, glielo consento di fare modifica descrizione no.
+
+162
+00:24:12,160 --> 00:24:16,320
+E queste sono le macro, diciamo, settaggi generici.
+
+163
+00:24:16,800 --> 00:24:22,400
+Se io entro in particolare in ristorazione posso andargli a dire: guarda, lui non deve fare né le fatture.
+
+164
+00:24:24,480 --> 00:24:43,520
+Non deve fare, non deve, non deve fare il pre conto, non deve, cioè posso settare addirittura se io vado nelle funzioni io potrei impedirgli di utilizzare il tasto reso, la l'annullo, cancella battuta, l'apertura a cassetta, cioè posso impedirgli di fare tutto, addirittura posso anche impedirgli di utilizzare la virgola come funzione.
+
+165
+00:24:44,880 --> 00:24:47,320
+Ovviamente adesso lo rendiamo abilitato.
+
+166
+00:24:48,160 --> 00:24:53,960
+Questi operatori qua sono importanti perché saranno degli operatori che io potrei agganciare, anche se non è il caso di questo cliente.
+
+167
+00:24:53,960 --> 00:25:01,640
+Immagino anche i palmari, quindi potrei creare operatori per i palmari che fanno possono fare determinate cose oppure no.
+
+168
+00:25:03,680 --> 00:25:07,760
+Allora continuiamo così come ci guida il software anagrafica clienti.
+
+169
+00:25:09,320 --> 00:25:12,080
+È molto intuitiva, vado ad aggiungere un cliente.
+
+170
+00:25:12,080 --> 00:25:18,040
+Chiaramente se il cliente, se questo nostro cliente deve fare poi fa la fattura eccetera eccetera, riusciamo a gestire tutto.
+
+171
+00:25:18,040 --> 00:25:23,240
+Quindi vedi, poi ci si iscrive la partita IVA e si attiva praticamente la ricerca.
+
+172
+00:25:23,520 --> 00:25:30,640
+C'è la possibilità, si attivano dei moduli, possiamo generare o solamente l'xml oppure possiamo fare tutto il ciclo della fattura.
+
+173
+00:25:31,120 --> 00:25:34,280
+Quindi qua c'è l'anagrafica di clienti cliente intuitiva.
+
+174
+00:25:34,720 --> 00:25:51,560
+La gestione dei listini è quello che abbiamo visto prima sul mio PC, sulla schermata di vendita, quindi è possibile andare a ordinare gli articoli perché il cliente ci chiede di vedere prima un articolo rispetto a un'altro sulla schermata di vendita e gestire i vari listini.
+
+175
+00:25:51,560 --> 00:25:59,160
+In questo caso c'ho solo il listino base e la gestione che poi vedremo nei listini avanzati che c'è la possibilità di fare i listini base.
+
+176
+00:25:59,160 --> 00:26:02,400
+Questo tasto è quello che prima o poi ho messo sulla schermata di vendita.
+
+177
+00:26:02,880 --> 00:26:09,920
+Le maschere ean non servono a questo cliente, servono nel retail, soprattutto quando ci troviamo delle bilance collegate.
+
+178
+00:26:10,240 --> 00:26:18,880
+Servono per far identificare i prodotti appeso a pezzo che provengono da ean e da QR code e quindi le maschere hanno le maschere.
+
+179
+00:26:19,240 --> 00:26:29,120
+Diciamo che si possono personalizzare i dati, i dati azienda e l'azienda del cliente, quindi qua andrà a mettere tutti i dati della del cliente.
+
+180
+00:26:30,240 --> 00:26:31,280
+Parametri generali.
+
+181
+00:26:31,280 --> 00:26:33,080
+Allora qui ci entriamo solo.
+
+182
+00:26:33,440 --> 00:26:38,240
+Non ti spaventare con tutti questi flag, capisci che il programma fa miriade di cose.
+
+183
+00:26:38,640 --> 00:26:41,280
+Qui ci andiamo a entrare solo se c'è un motivo per entrarci.
+
+184
+00:26:41,680 --> 00:26:56,880
+Cioè io entro qua perché devo fare, magari il cliente mi chiede qualcosa di particolare, io entro qua o mi ricordo che devo andare a vedere in questi settaggi generici, oppure chiedi a me, a Ivan, chiedi al supporto e insomma e ti dicono guarda, dobbiamo andare qui, dobbiamo modificare sto campo.
+
+185
+00:26:57,120 --> 00:27:06,760
+Per esempio in ristorazione non viene fregato vista statistica giorno solare perché spesso loro lavorano oltre la 00:00.
+
+186
+00:27:06,960 --> 00:27:11,600
+E per loro l'orario lavorativo è quello che va dalle, che so, dalle 08:00 pm fino alle 02:00 am.
+
+187
+00:27:11,600 --> 00:27:20,880
+No, se io gli metto questo flag qua, io vincolo praticamente la consultazione delle statistiche alla mezza al giorno solare, no?
+
+188
+00:27:20,880 --> 00:27:22,640
+E non è il caso di questo cliente.
+
+189
+00:27:23,360 --> 00:27:35,360
+Poi c'è tutta una serie di, diciamo, di personalizzazioni che scopriremo insieme man mano che scoprirà il prodotto anche su altri settori merceologici.
+
+190
+00:27:37,040 --> 00:27:48,160
+ti condivideremo, se ti fa piacere, dei webinar passati fatti per argomenti su hype retail in maniera settoriale, per esempio tagli e colori, tabacchi.
+
+191
+00:27:48,160 --> 00:27:59,160
+Quindi ci sono dei dei webinar che durano più o meno un'ora circa e ti danno almeno il punto di riferimento su quello che magari puoi incontrare qua, sia impostazioni di base.
+
+192
+00:27:59,760 --> 00:28:01,440
+OK, quindi esco di qua.
+
+193
+00:28:02,800 --> 00:28:08,200
+Allora, parametri barriera qua definisce invece come la nostra cassa deve operare.
+
+194
+00:28:10,120 --> 00:28:17,600
+OK, il programma è multi azienda, multi magazzino, multipostazione, multi negozio.
+
+195
+00:28:17,920 --> 00:28:25,520
+Significa che io posso avere all'interno dello stesso ristorante più casse che sono collegati tra di loro.
+
+196
+00:28:25,840 --> 00:28:32,520
+Posso avere più ristoranti che sono collegati sul territorio nazionale che sono con.
+
+197
+00:28:33,840 --> 00:28:42,760
+La definizione di queste interconnessioni e del lavoro che fanno è definita dal gruppo POS, cioè il gruppo POS mi definisce l'ambiente di lavoro.
+
+198
+00:28:42,760 --> 00:28:48,840
+Se io in questo caso è un cliente stand alone unico e solo con una cassa semplice, io lascio così com'è.
+
+199
+00:28:49,200 --> 00:28:57,280
+Però gli posso dire: guarda, è chiaro che il magazzino di riferimento è magazzino base, listino di partenza e listino base, perché non ho creato altro listino.
+
+200
+00:28:57,280 --> 00:29:02,480
+Però, visto che è fastidioso, soprattutto in ristorazione, toglimi l'obbligo del subtotale.
+
+201
+00:29:02,960 --> 00:29:22,400
+Quindi quando vado a mettere un pre conto, uno scontrino, non devo obbligatoriamente cliccare totale e poi posso potrei anche dire quando vado in cassa non chiedermi l'operatore ogni volta io devo mettere la pass 12345 oppure tutti e due nel caso di Ivan, ma potrei collegarla a un operatore automatico che non faccio in questo momento.
+
+202
+00:29:22,720 --> 00:29:31,880
+Quindi questo delle personalizzazioni qui sono cioè sono dei settaggi molto intuitivi, non mi soffermo su ognuno di essi, altrimenti non finiamo più.
+
+203
+00:29:32,240 --> 00:30:02,120
+però ti faccio vedere che se vado in avanzate hai una miriade di cose, quindi la gestione per esempio degli articoli a prezzo a zero e addirittura siamo in grado di personalizzare anche ciò che viene a pie di scontrino, cioè sotto lo scontrino poi potremmo determinare, non è il caso della ristorazione che ogni scontrino viene identificato con un codice a barre, questo serve più nella nella gestione dei fashion, tagli e colori oppure potremmo scrivere grazie per aver preferito il nostro ristorante, venite a trovarci i
+
+204
+00:30:02,320 --> 00:30:04,640
+Un indirizzo posso mettere anche un'immagine?
+
+205
+00:30:06,640 --> 00:30:10,480
+Allora no, l'immagine, perché non la non tutte.
+
+206
+00:30:10,480 --> 00:30:16,240
+Siccome qua andiamo sulle stampanti fiscali, non tutte le stampanti fiscali hanno questa possibilità.
+
+207
+00:30:16,520 --> 00:30:22,920
+Però con le nostre stampanti fiscali è possibile, diciamo, caricare delle immagini.
+
+208
+00:30:24,480 --> 00:30:47,040
+Fisse correggimi se sbaglio, IVA sì a piede scontrino ti consiglio sinceramente di non andare a fare come dice Pasquale qui la qui soltanto a livello secondo me io ho sempre visto una cosa molto utile, ripeto per più per il retail, per dire la stampa del Lean, per eventualmente fare un annullamento, un reso molto veloce, quello sì.
+
+209
+00:30:47,440 --> 00:30:54,360
+In ristorazione mettiamo per dire un'immagine a più scontrino che ormai vedo non si fa più per un questione di
+
+210
+00:30:54,520 --> 00:30:57,640
+Risparmio la si mette in testa, ma non in coda.
+
+211
+00:30:57,640 --> 00:31:07,560
+Eventualmente, però la le custom la gestiscono nel footer, la gestione la fai da sì, io ti dico, la vedo.
+
+212
+00:31:08,120 --> 00:31:14,600
+poco e anche obsoleta, perché tutti ormai vanno al risparmio carta e quindi le lasciamo per le per le informazioni.
+
+213
+00:31:17,040 --> 00:31:35,960
+Sì, no, chi te la chiede ce la metti da tastiera, però gli dici guarda, portalo a dire guarda, mettiamola in testa allo scontrino, quello sicuramente, ma in coda diamogli delle informazioni un po' più come a me questa funzione ad esempio piace molto perché per dire anche adesso faccio 1 1 piccolo.
+
+214
+00:31:38,560 --> 00:31:51,440
+Regressione, però per dire, nello scontrino possono dire uno non ha magari il modulo promo, però può vuole fare che sabato c'ha un evento che fa la pizza al 10% di sconto, lo può andare a mettere qui.
+
+215
+00:31:51,600 --> 00:31:59,120
+Metti ricordati che sabato prossimo hai la pizza al 10% se consegni questo scontrino, cioè è un escamotage, no?
+
+216
+00:31:59,520 --> 00:32:02,480
+Che è molto bello, è molto bello questo qui.
+
+217
+00:32:04,160 --> 00:32:14,840
+Allora, sempre qui, come vedi, allora devi pensare che all'interno del software troveremo molto spesso la voce preventivo, che poi è associata alla funzione pre conto.
+
+218
+00:32:14,840 --> 00:32:28,640
+Sarebbe, come gli piace chiamare Ivan via col vento o come lo definisco io, addestramento al personale che vedremo ovviamente che software fa e quindi viene, diciamo, in qualche modo identificato come una sorta di preventivo.
+
+219
+00:32:30,080 --> 00:32:39,360
+Sulla gestione invece delle stampe possiamo personalizzare ciò che viene stampato, per esempio conto pre conto pro forma, chiamiamo come vogliamo e quindi dà la possibilità di settarlo.
+
+220
+00:32:40,320 --> 00:32:56,240
+Nella parte contestuale CR è ancora molto bella questa funzione potresti avere, non è il caso di questo cliente perché mi ha già detto che vuole fare una sorta di poké, no, ma se è un cliente diciamo che non ha molte pretese di ristorazione.
+
+221
+00:32:56,600 --> 00:32:59,360
+Quindi vuole gestire solamente le comandi, per capirci.
+
+222
+00:33:00,040 --> 00:33:16,320
+potrebbe essere sufficiente solo a prevedere nella versione base, senza attivare il modulo, diciamo di ristorazione, perché il software ci dà la possibilità di stampare delle comande contestuali o allo alla sospensione dello scontrino all'emissione dello scontrino.
+
+223
+00:33:16,320 --> 00:33:22,800
+Lo decidiamo noi e possiamo determinare ogni singolo reparto su quale gruppo di stampa va.
+
+224
+00:33:23,120 --> 00:33:28,880
+Questa funzione serve per gestire da una parte i talons, quelle che si utilizzano per esempio nelle fiere, no?
+
+225
+00:33:29,320 --> 00:33:37,680
+Io per esempio prendo una panina e lui mi stampa due ticket sotto, ma può essere gestita anche per stampare, diciamo, 1 1 piccole comande.
+
+226
+00:33:38,080 --> 00:33:43,080
+Diciamo che vengono fatte direttamente dalla cassa principale, quindi senza attivare il modulo ristorazione.
+
+227
+00:33:43,080 --> 00:33:46,520
+È una funzione molto carina e molto usata.
+
+228
+00:33:46,520 --> 00:33:57,680
+Non è il caso di questo cliente perché già ci ha chiesto di gestire il panino in maniera il panino in maniera costruttiva.
+
+229
+00:33:58,560 --> 00:34:04,920
+Quindi esco dalla dai parametri di barriera, tagli moneta, è inutile che ci entro dentro.
+
+230
+00:34:05,680 --> 00:34:13,760
+Questo serve per la gestione del calcolo del resto veloce sulla moneta che mi ha dato.
+
+231
+00:34:14,239 --> 00:34:16,360
+La gestione dei ticket è un mondo.
+
+232
+00:34:16,880 --> 00:34:18,960
+C'è rimasta questa parte qua, perché?
+
+233
+00:34:19,679 --> 00:34:26,920
+Diciamo, il software gestisce tutte le tipologie di ticket, quindi sia quelli elettronici sia quelli cartacei.
+
+234
+00:34:26,920 --> 00:34:46,320
+A me quelli cartacei non li utilizza più nessuno, però ovviamente è rimasta la funzione, è un modulo che gestisce questo, è vero, preferisce di buoni header e atletici forme di pagamento che sono quasi tutte quelle che ci servono impostate di default.
+
+235
+00:34:46,880 --> 00:34:49,199
+Il corrispettivo sulla parte CR.
+
+236
+00:34:50,480 --> 00:34:54,679
+Chiara, il cliente non so se ha senso metterlo, mi chiede il non riscosso.
+
+237
+00:34:54,960 --> 00:35:06,240
+Posso comunque andare ad aggiungere una forma di pagamento qualsiasi e qui lo vado a settare sul corrispondivo del tender della stampante fiscale.
+
+238
+00:35:07,080 --> 00:35:09,320
+Beh, nel caso nostro dovrebbe essere.
+
+239
+00:35:10,000 --> 00:35:26,040
+Io per la gestione per esempio dei ticket oppure non ho risposto servizi, non ho risposto beni, quindi mi fai, cioè vuoi personali, poi settarla, cioè puoi creare delle forme di pagamento se servono, senti di default già ci sono tutte, scendiamo ancora più giù.
+
+240
+00:35:26,800 --> 00:35:36,960
+Allora il codice movimento di magazzino è anche una funzione che qui non ci entri, però qua proprio si vede tutta la potenzialità del software.
+
+241
+00:35:37,600 --> 00:36:05,000
+Perché noi andiamo a gestire tutti i documenti, diciamo che vengono emessi in Italia, possiamo anche inventarli e ogni singolo documento è possibile personalizzare le funzioni che questo fa, interviene sul magazzino, in contabilità, interviene sul magazzino in giacenza, interviene sulle sullo scadenziario, interviene sui sui documenti di carico.
+
+242
+00:36:05,440 --> 00:36:12,720
+I documenti di scarico interviene sul fornitore, non interviene sulla vendita, quindi qua veramente ci entro solo se ho un motivo.
+
+243
+00:36:13,160 --> 00:36:30,240
+Però guarda, abbiamo fatto degli impianti veramente con dei documenti di magazzino, con trasferimenti automatici dal magazzino, diciamo al magazzino via col vento al magazzino a testamento del personale, tutto in un One click, in un unico click, quindi veramente non abbiamo limiti.
+
+244
+00:36:31,440 --> 00:36:34,680
+Ovviamente ai codici di movimento è abbinata alla numerazione.
+
+245
+00:36:35,360 --> 00:36:49,600
+quindi se vado a creare dei codici, quindi qua non ci non ho motivo di entrarci perché la numerazione è progressiva, a meno che non vogliono più punti vendita e devo identificare uno dall'altra, quindi devo mettere le lettere a fianco alla numerazione.
+
+246
+00:36:51,240 --> 00:37:01,920
+OK, la chiusura periodica sono via delle operazioni che si fanno generalmente a fine anno, quando magari si vuole ripartire da zero, azzerare tutte le giacenze della.
+
+247
+00:37:02,640 --> 00:37:06,080
+Del magazzino oppure intervenire su sui singoli reparti.
+
+248
+00:37:06,640 --> 00:37:14,240
+In ristorazione ha poco, c'ha poco senso la il magazzino, allora il software fa distinta base, fa tutto quello che devo fare.
+
+249
+00:37:14,240 --> 00:37:22,800
+Però il consiglio che do sempre è non andare mai a buttarsi, integrarsi nel magazzino della ristorazione, un bagno di sangue che non porta da nessuna parte.
+
+250
+00:37:23,040 --> 00:37:30,960
+Esistono degli strumenti alternativi per avere gli stessi risultati, che non è quello di contare il numero di vangole che metto sugli spaghetti.
+
+251
+00:37:31,960 --> 00:37:33,800
+cioè questo è per esperienza.
+
+252
+00:37:34,720 --> 00:37:37,840
+Andiamo avanti, incontriamo articoli avanzati.
+
+253
+00:37:37,840 --> 00:37:45,600
+Ecco, questo voleva arrivare qui, quindi noi siamo partiti da articoli principali, articoli avanzati, articoli avanzati, due stendo come menù.
+
+254
+00:37:46,080 --> 00:37:56,160
+Se faccio trova non è altro che la diciamo gli articoli che avevamo inserito in precedenza qui e negli articoli troviamo anche.
+
+255
+00:37:56,480 --> 00:38:00,720
+Già delle varianti di default del software precarica che sono pronte all'uso.
+
+256
+00:38:01,040 --> 00:38:04,120
+Ma vedi, io ho gestito prima la Coca-Cola come bibita.
+
+257
+00:38:04,400 --> 00:38:09,720
+Se ci clicco sopra nella schermata semplificata, io ho visto i dati che mi servono.
+
+258
+00:38:09,720 --> 00:38:24,720
+No, però negli articoli avanzati, siccome il software fa una miniade di cose, come puoi immaginare, esistono tutta una serie di informazioni aggiuntivi che non è detto che mi serva popolare quando parliamo di ristorazione, mi serve popolare quando parliamo di retail.
+
+259
+00:38:25,080 --> 00:38:54,720
+di un'altro tipo di attività, ma non ristorazione e quindi mo io gli articoli io li creo di qua o li crea sulla schermata semplificata sempre la stessa cosa è ovviamente in tutte queste diciamo con funzioni aggiuntive non vengono, non sono state popolate, ma a me poco interessa, quindi qui in articoli avanzati trovi, trovi, trovi sta cosa qui listini avanzati.
+
+260
+00:38:54,960 --> 00:38:59,160
+La stessa cosa, cioè nel senso che posso creare più listini.
+
+261
+00:38:59,160 --> 00:39:05,960
+Adesso non so se questo cliente ha più listini, ma li posso creare da qui, quindi aggiungo un listino.
+
+262
+00:39:06,400 --> 00:39:11,040
+Posso anche fare in modo che il listino lo posso agganciare al suo listino di origine.
+
+263
+00:39:11,320 --> 00:39:22,840
+Posso determinare se il listino deve essere già con i prezzi vati oppure con il netto di IVA, cioè posso posso fare un po' di posso personalizzare un bel po' di listini avanzati aliquote IVA.
+
+264
+00:39:23,200 --> 00:39:25,520
+Entrarci dentro, insomma, è una cosa banale.
+
+265
+00:39:25,520 --> 00:39:43,000
+Qui c'è quel famoso collegamento che ti dice che l'aliquota IVA al 10% viene buttata sul reparto tuo del registratore di cassa, quindi completamente allineato con le nostre stampate di default, a meno che non sia cambiata la programmazione della stampante già agganciata.
+
+266
+00:39:43,680 --> 00:39:46,080
+Le pagine post ci siamo dati proprio all'inizio.
+
+267
+00:39:46,960 --> 00:39:53,760
+Vedi, io sto facendo tutto l'iter perché è come se fosse una checklist di configurazione, quindi non mi posso sbagliare.
+
+268
+00:39:54,080 --> 00:39:58,080
+Poi siamo entrati prima che era personalizzato le casse aggiuntive.
+
+269
+00:39:58,080 --> 00:40:09,120
+Non è il caso di questo cliente che ha solamente cassa uno, ma se fossero più casse io le vado ad aggiungere qua o semplicemente le vado a eliminare perché non mi servono, quindi non ha nessun impatto.
+
+270
+00:40:09,120 --> 00:40:14,800
+Ovviamente la cassa uno non la deve eliminare perché siamo noi la cassa uno, OK?
+
+271
+00:40:15,200 --> 00:40:23,520
+E quindi siamo passati dalle sì, vai quello che ti vuole fare, ti sta facendo vedere Pasquale, no?
+
+272
+00:40:23,520 --> 00:40:30,440
+OK che non è interessante per questa installazione, ma per il futuro bravo, cioè per il futuro.
+
+273
+00:40:30,440 --> 00:40:39,040
+Tu quando hai un cliente, no, perché tra virgolette, il più complicato, ma non è vero, magari il retail.
+
+274
+00:40:39,280 --> 00:40:45,480
+Però tu sappi che il software fa veramente, come ti ripeto lui, tante cose.
+
+275
+00:40:45,600 --> 00:40:52,080
+Quindi se uno tipo ha un bazar cinese conta con tre punti cassa, voglio la gestione.
+
+276
+00:40:52,240 --> 00:41:02,160
+Quindi poi dopo c'è anche il modulo Hyperstore, ovviamente per il magazzino, però già ti fa vedere quindi la grandezza settoriale che il software.
+
+277
+00:41:02,480 --> 00:41:09,040
+E va a prendere, non spaventarti però il tuo cliente o il prodotto, ecco, hai capito?
+
+278
+00:41:10,000 --> 00:41:26,160
+Cioè adesso non riusciremo, cioè anzi io sinceramente tutte le funzioni non le ho mai usate perché ne hai veramente tante, quindi sappi che per qualsiasi settore comunque c'è la verticalizzazione giusta del software.
+
+279
+00:41:26,480 --> 00:41:27,000
+Ok, ecco.
+
+280
+00:41:29,120 --> 00:41:37,680
+Ok, grazie Ivan, sì, e poi comunque se ti fa piacere o possiamo organizzare anche un'altra sessione formativa, no?
+
+281
+00:41:38,240 --> 00:41:55,840
+Perché giustamente io parlo, presupposto, se tu lo conosci, stoff inizia, inizia, diciamo a proporre anche io la panoramica pure che ti ha spiegato Ivan è generica, perché ti devi far capire tu che cosa riesci a fare oltre a questo cliente che andremo a fare e ti aiuteremo a farlo, ovviamente no.
+
+282
+00:41:56,240 --> 00:41:58,720
+Io punto sempre a farlo, no?
+
+283
+00:41:59,320 --> 00:42:25,440
+Giuseppe, quello che ti voglio dire è fallo sì, studiandotelo te, ma fallo sul cliente, nel senso, dici OK, ho un negozietto, te lo faccio, cioè digli sì, facciamo, c'ho il software che fa per te, ovviamente noi ti facciamo il corso, tu glielo fai vedere, no, però non spaventare e dire no, guarda, ho il software che fa solo ristorazione, no, cavolo, no, andiamo su quel settore lì, no, perché in quello io ti dico noi.
+
+284
+00:42:25,800 --> 00:42:39,480
+Pasquale, ma anche io poi abbiamo fatto delle installazioni, soprattutto io più sul retail, no, che hanno veramente dato delle grandissime soddisfazioni, ma non a me, cioè a me come installatore sì, ma soprattutto al cliente come gestione.
+
+285
+00:42:39,480 --> 00:42:55,440
+E io l'ho sempre visto come solidità, cioè io su centinaia di migliaia di articoli, la velocità che c'è questo software qui nel scannerizzare, nel io adoravo la serie dei coupon, le promozioni, la gestione dei carichi.
+
+286
+00:42:55,720 --> 00:43:00,440
+L'XML di carico così sul retail questo dà veramente il massimo.
+
+287
+00:43:00,440 --> 00:43:14,960
+Ecco quindi però ti dico già che tanto dovrò proporlo a qualche cliente, anche tipo negozi di vestiti e queste cose bravo, hai il suo, hai colto, hai colto il segno di quello che stiamo facendo adesso no?
+
+288
+00:43:14,960 --> 00:43:25,640
+E darti la adesso hai uno strumento che ti puoi sentire tranquillo e hai delle persone dietro che ti aiutano nel proporre a tutte le attività che hanno necessità di avere una soluzione.
+
+289
+00:43:25,840 --> 00:43:26,920
+di automazione.
+
+290
+00:43:27,120 --> 00:43:39,120
+Questo è diciamo il senso causale degli scarichi è intuitiva, cioè quando poi devo scaricare deteriorato, consumazione personale, insomma la puoi personalizzare.
+
+291
+00:43:39,120 --> 00:43:47,160
+Gruppi, bilancio e bilancio, questi li sorvoliamo perché li affrontiamo nel momento opportuno, diciamo quando dobbiamo connettere una bilancia.
+
+292
+00:43:47,680 --> 00:43:52,320
+Vedi io in un in poco mi sono fatto tutto il menù di configurazione.
+
+293
+00:43:52,600 --> 00:43:59,960
+Ovviamente dici, ma a me che mi interessa in questo fase, a te interessa i reparti che abbiamo fatto, praticamente andare in anagrafica articoli e fare gli.
+
+294
+00:44:00,080 --> 00:44:02,400
+articoli così come li ho fatti io, no?
+
+295
+00:44:02,680 --> 00:44:08,480
+OK, però adesso affacciamoci sulla parte di ristorazione che è proprio specifica per questo cliente.
+
+296
+00:44:08,480 --> 00:44:21,200
+Sì, è tutto bello qua, vediamo in ristorazione che cosa ho in più dice, ma Madonna, c'ho tutta una serie di configurazioni in più, però ci sono delle configurazioni che adesso ti spiego, però ci servono solo due cose qua dentro, mo ti faccio vedere.
+
+297
+00:44:21,200 --> 00:44:29,240
+La prima cosa è la gestione delle sale, il cliente ha delle sale, gestisce dei tavolini, una sala e basta.
+
+298
+00:44:30,240 --> 00:44:35,880
+Ok, allora io questo qua vado a eliminare, vado a eliminare questa e vado a eliminare questa.
+
+299
+00:44:36,400 --> 00:44:39,360
+OK, OKE, questa è la sala uno.
+
+300
+00:44:39,760 --> 00:44:44,440
+A questo punto la dobbiamo personalizzare la sala uno, vedi, c'è la configura.
+
+301
+00:44:44,440 --> 00:44:48,960
+OK, quindi andiamo a disegnare quanti tavoli c'hai in questa sala?
+
+302
+00:44:49,000 --> 00:44:52,640
+Come si fa a disegnare in maniera semplicissima?
+
+303
+00:44:52,960 --> 00:44:55,920
+Vedi lo sto, poi vedi come sto spostando i tavoli.
+
+304
+00:44:56,560 --> 00:45:00,720
+Se clicco due volte sul tavolo posso dire quanti posti c'ha questo tavolo?
+
+305
+00:45:00,720 --> 00:45:02,400
+Guarda ce ne ha quattro, per esempio.
+
+306
+00:45:02,400 --> 00:45:05,680
+OK, qua mi compaiono le tue sedie, vedi?
+
+307
+00:45:06,480 --> 00:45:14,280
+Posso diciamo cliccarci sul tavolo e per esempio ruotarlo per esempio questo l'ho ruotato di 45 °.
+
+308
+00:45:14,280 --> 00:45:15,840
+Gli posso dare un codice a matrice.
+
+309
+00:45:15,840 --> 00:45:24,480
+Questo serve per la generazione di QR code, un'altro mondo che poi avremo modo di spiegarti, non è non ci serve per questo cliente.
+
+310
+00:45:24,800 --> 00:45:43,920
+Se ho necessità di aggiungere qua mettiamo per esempio sei persone, questa sei persone che metto qua non è che si possono sedere massimo sei persone o minimo sei persone, però quando tu Apri il tavolo lui di default dice si sono sedute sei persone, ovviamente tu lo vai a correggere, no?
+
+311
+00:45:44,240 --> 00:45:51,760
+Pure queste serve questo se io devo aggiungere il tavolo vado di qua, mi posso prendere un tavolo qualsiasi di questi qua tondi.
+
+312
+00:45:52,160 --> 00:45:59,920
+o praticamente rettangolari, quindi praticamente lo prendo e lo trascino, vedi, semplicissimo.
+
+313
+00:46:01,440 --> 00:46:14,480
+Quindi qua praticamente vai a fare una sorta di configurazione e personalizzazione della sala dove puoi andare a settare, posizionare un po' i tavoli, diciamo come ce l'ha veramente il cliente.
+
+314
+00:46:17,040 --> 00:46:19,200
+OK, andiamo, portiamo qua.
+
+315
+00:46:19,680 --> 00:46:22,880
+Ho messo qua a cacchio, ma non è importante.
+
+316
+00:46:22,880 --> 00:46:29,840
+No, te poi ci giochi un po', tu faccio OK, ma l'altra cosa qua deve anche la lunghezza e la larghezza della sala, vedi?
+
+317
+00:46:30,640 --> 00:46:32,960
+OK, a che a che serve questo?
+
+318
+00:46:32,960 --> 00:46:39,280
+serve perché dopo, in fase di visualizzazione, voglio far comparire i tavoli un po più piccoli, un po più grandi.
+
+319
+00:46:39,600 --> 00:46:46,520
+Te lo faccio vedere quando andiamo lì in vendita, quindi la sala praticamente è bella e fatta.
+
+320
+00:46:46,720 --> 00:46:59,040
+Il software di default suggerisce l'utilizzo di due palmari, ma in questo caso il cliente non ce li ha nemmeno i palmari, quindi non mi vado a soffermare sopra, basta che fai OK, portate e tiri bevande siamo entrati prima.
+
+321
+00:47:00,040 --> 00:47:07,120
+Quello che abbiamo fatto, l'abbinamento no, qui ci vuole, ci chiede un'altra cosa, ci chiede la stampante di riferimento che non abbiamo fatto.
+
+322
+00:47:07,680 --> 00:47:10,880
+Ci entreremo dopo con le stampanti, pietanze e bevande.
+
+323
+00:47:10,880 --> 00:47:21,280
+Effettivamente io gli articoli potrei fare anche qua, cioè non è che li devo fare per forza di là, cioè se io mi trovo qua in questa schermata e voglio aggiungere una pietanza lo posso fare.
+
+324
+00:47:21,280 --> 00:47:29,640
+Faccio aggiungi pietanza e faccio panino Parma.
+
+325
+00:47:31,240 --> 00:47:59,360
+gli mette il prezzo 13 € OK dopo entriamo dentro per vedere tutti quei settaggi che c'ha quindi una volta che l'ho creato qua me lo trovo anche dall'altra parte il menù l'abbiamo visto prima il menù del giorno non credo a questo cliente interesse ma c'è la possibilità di fare un menù tipo oggi facciamo questo e quello menù fissi idem OK
+
+326
+00:48:00,080 --> 00:48:10,280
+Ok monitor, il software ha la possibilità di avere anche dei circa il monitor, cioè anziché arrivare la comanda su stampante arriva su monitor.
+
+327
+00:48:12,200 --> 00:48:24,920
+È un modulo di hai per vedere, si chiama poldo cucine e lo sorvoliamo perché a parte che qua ha un settaggio chiamo i monitor come li devo chiamare cucina pizzeria, gli do un nominativo.
+
+328
+00:48:26,240 --> 00:48:29,600
+La postazione comando è quello che ci volevo andare io prima.
+
+329
+00:48:29,600 --> 00:48:41,560
+Vedi quando clicco su postazione comando lui mi dice, Guarda, ci manca una suite che è il poldo server, che è quello che determina le stampe, che non l'abbiamo scaricata perché ovviamente è installato solo il poldo il i pretail.
+
+330
+00:48:41,560 --> 00:48:42,880
+Come si fa a scaricare?
+
+331
+00:48:44,360 --> 00:48:46,520
+Basta che vai nella cartella il pretail.
+
+332
+00:48:51,360 --> 00:48:56,560
+Sempre da Hyperside, che è la finestra sul mondo di Hyper Retail.
+
+333
+00:48:56,800 --> 00:49:04,320
+Ecco, questo magari spieghiamoglielo un po' meglio a Giuseppe, perché ho visto che tu mi hai chiesto, Giuseppe, dove scaricare Hyper Retail?
+
+334
+00:49:04,320 --> 00:49:07,760
+No, l'esecuibile, comunque adesso sono entrato, sì.
+
+335
+00:49:08,160 --> 00:49:09,720
+Che era dal sito?
+
+336
+00:49:09,720 --> 00:49:19,920
+No, io ti ho mandato, te l'ho mandato, però a hyperside è veramente il centro, diciamo di download, chiamiamolo così, no?
+
+337
+00:49:20,400 --> 00:49:30,840
+Lo store per andare a fare gli aggiornamenti, andare a scaricare tutti quei che adesso tutti quei gran tanti tool che abbiamo, programmi che abbiamo di verticalizzazione.
+
+338
+00:49:32,680 --> 00:49:43,320
+Cioè qui, quindi è la e poi come hai detto, è il è la finestra sul mondo di Hyper retail, cioè da qui ti affacci il mondo del download.
+
+339
+00:49:43,320 --> 00:49:54,800
+Qui è tutto, è tutto aggiornato qua perché te lo dice, altrimenti se esce un aggiornamento di una delle applicazioni installate ti chiederà di fare l'aggiornamento e procedi.
+
+340
+00:49:55,120 --> 00:49:56,800
+Quindi gli aggiornamenti sono automatici.
+
+341
+00:49:57,040 --> 00:50:01,160
+Il setup l'abbiamo visto prima perché l'hai installato il setup OK.
+
+342
+00:50:01,560 --> 00:50:07,640
+Quindi questi questi due menù insieme in qualche modo già li hai, li hai, diciamo esplorati sullo store.
+
+343
+00:50:08,080 --> 00:50:11,840
+Possiamo scaricare tutte le suite software che ci possono servire.
+
+344
+00:50:11,840 --> 00:50:27,840
+Per esempio, vedi qua, sappi che se tu gestisci un nostro PC con un monitor esterno potresti gestire la pubblicità, gli spot su monitor esterno e questa applicazione si chiama Hypered sport, è gratuita, non ha nessun costo.
+
+345
+00:50:28,720 --> 00:50:33,440
+OK, la stessa cosa anche per l'applicazione che ci consente di vedere i prezzi.
+
+346
+00:50:33,440 --> 00:50:39,160
+Questo è più nel genere store, c'è l'hyper store, il modulo ristorazione.
+
+347
+00:50:39,160 --> 00:50:53,760
+Se ci clicchi sopra te lo spiega, ti fa vedere le immagini, eventualmente ti dice anche se ci sono dei dei setup, diciamo da scaricare, quindi delle schede informative.
+
+348
+00:50:54,160 --> 00:50:57,680
+Se scendi più giù dove vedi qua
+
+349
+00:50:58,000 --> 00:50:59,880
+Ti dice già se i moduli sono attivi o no.
+
+350
+00:50:59,880 --> 00:51:06,080
+In questo caso non sono attivi, sono il modulo magazzino, il modulo promozionale, il collegamento alle bilance.
+
+351
+00:51:08,240 --> 00:51:14,480
+Suite Poldo è 1 1 gestionale delle ordinazioni, come lo stesso Order.
+
+352
+00:51:15,400 --> 00:51:29,800
+Poldo Pocket è per i palmari, poldo cucine, il monitor in cucina per le comande, questo è per il palmare della presa comanda, questo è per l'inventario, questo è per la fatturazione elettronica.
+
+353
+00:51:29,800 --> 00:51:34,400
+Il modulo di messa via, cioè non ti spaventare, vedi quanti moduli ci sono?
+
+354
+00:51:34,400 --> 00:51:42,560
+No, ma se tu vuoi vuoi utilizzare una scorciatoia, quindi non vuoi andare a cercare quello che ti serve qua in mezzo, abbiamo messo scarica per nome.
+
+355
+00:51:44,880 --> 00:51:49,720
+E quindi io vado qua e per esempio mi serve il poldo server.
+
+356
+00:51:52,360 --> 00:51:53,400
+Vedi lo sta scaricando?
+
+357
+00:51:54,120 --> 00:52:02,880
+OK, se io vado la scrivo hyperstone sarebbe il modulo della backoff, me lo scaricavo lo stesso qui è diciamo è una sorta di catalogo.
+
+358
+00:52:02,880 --> 00:52:06,160
+Ecco qua l'ha scaricato, vedi sta qua.
+
+359
+00:52:06,320 --> 00:52:09,080
+OK, quindi adesso.
+
+360
+00:52:10,920 --> 00:52:15,840
+Poi devo, forse devo uscire un po' qua, vedi che adesso mi fa accedere un po' impostazioni comande.
+
+361
+00:52:15,840 --> 00:52:21,200
+Sì, qua va bene se queste di default, mo le cancelliamo proprio.
+
+362
+00:52:24,320 --> 00:52:25,840
+sì, facciamo così.
+
+363
+00:52:28,640 --> 00:52:34,440
+Allora lui c'ha un elimina, sì, elimina.
+
+364
+00:52:35,920 --> 00:52:40,160
+OK, allora ho due stampanti per le comande e qui quante stampanti abbiamo?
+
+365
+00:52:41,200 --> 00:52:46,760
+Ho una in questo cliente tuo, quante stampanti le comande abbiamo?
+
+366
+00:52:47,440 --> 00:52:52,560
+Allora no, uno dovrebbe essere 111 OK.
+
+367
+00:52:56,000 --> 00:52:58,800
+Ovviamente non la chiamo la cucina, se no puccino.
+
+368
+00:53:00,040 --> 00:53:03,480
+Pucina così OK, che cos'è?
+
+369
+00:53:03,480 --> 00:53:04,800
+È un monitor?
+
+370
+00:53:05,320 --> 00:53:10,320
+È una stampante, una stampante export.
+
+371
+00:53:10,480 --> 00:53:26,320
+OK, se io scelgo stampante devo necessariamente stampare la installare la stampante, i driver della stampante sotto i driver di Windows che stampante dei comandi è una p tre.
+
+372
+00:53:27,600 --> 00:53:30,880
+OK, allora tu installa la stampante p tre.
+
+373
+00:53:31,440 --> 00:53:34,480
+Poi dopo qua nelle stampanti ti già c'è, eccola qua.
+
+374
+00:53:34,680 --> 00:53:35,400
+Sì, l'ho installata.
+
+375
+00:53:36,560 --> 00:53:39,440
+OK, perfetto, perché questa cosa qua?
+
+376
+00:53:39,760 --> 00:54:00,640
+Allora con ex post tu subito fai scrivi solo un indirizzo IP della stampante collegato, però questa se la se installiamo i driver ci dà una marea di possibilità di personalizzare i layout di stampa delle comande che difficilmente si fa, però il cliente potrebbe chiedere infatti se vado qua nei configurazione dei modelli
+
+377
+00:54:00,960 --> 00:54:14,440
+Vedi, il programma mi dà un modello per il tavolo, un modello per l'asporto, il domicilio, perché ogni ogni layout di stampa ha la ha la sua, ha il suo disegnino e se ci clicco ancora sopra mi si apre la possibilità di modificare.
+
+378
+00:54:14,440 --> 00:54:16,400
+Vedi il disegno di stampa della comanda?
+
+379
+00:54:16,440 --> 00:54:19,680
+OK, ti diverti, questo lo posso fare.
+
+380
+00:54:22,400 --> 00:54:27,840
+hai possibilità di divertirti come un pazzo, però non mettergliela tanto in testa ai clienti.
+
+381
+00:54:34,600 --> 00:54:43,840
+L'altra cosa interessante, vedi magazzino scarico merce e siccome la ristorazione è un mondo particolare, è molto particolare.
+
+382
+00:54:45,280 --> 00:54:48,960
+Siccome può non è il caso tuo, te lo dico per una tua nozione.
+
+383
+00:54:49,280 --> 00:54:56,480
+Il cliente potrebbe avere dei centri di produzione diversi, quindi potrebbe avere la cucina, la pizzeria, potrebbe avere.
+
+384
+00:54:56,480 --> 00:54:59,960
+Allora che cosa abbiamo fatto a livello del software e oltre a fare la gestione?
+
+385
+00:55:00,120 --> 00:55:18,600
+del magazzino classica, siamo in grado di dire che se per esempio, che so, la il panino esce dalla stampante cucina che si trova al primo piano perché magari c'ho la cucina più al secondo piano, io ti posso agganciare un magazzino dove deve essere scaricata la merce, quindi la merce.
+
+386
+00:55:18,600 --> 00:55:26,720
+In quel caso chi comanda lo scarico della merce e nel diciamo nel laboratorio dove quella comandava perché me l'ho scaricata lì.
+
+387
+00:55:28,000 --> 00:55:32,960
+Oppure se lascio gruppo post generico si prenderà la gestione del magazzino del gruppo post.
+
+388
+00:55:33,400 --> 00:55:36,680
+Te lo dico, difficilmente ti capiterà di andare a fare questo.
+
+389
+00:55:36,680 --> 00:55:42,000
+Ti ripeto, perché è da pazzi buttarsi nel magazzino, però te l'ho detto come nozione.
+
+390
+00:55:42,400 --> 00:55:44,280
+Allora qua per esempio ho messo cucina.
+
+391
+00:55:44,560 --> 00:55:55,840
+A questo punto posso tornare sulle pietanze qua allora gli diciamo i panini sicuramente me li devi stampare in cucina, così pure gli sfizi.
+
+392
+00:55:57,960 --> 00:56:07,280
+OK, è il toast perfetto, il resto niente, quindi pure le bibite non mi interessa che le stanno, quindi niente.
+
+393
+00:56:09,120 --> 00:56:11,840
+E le birre niente, non mi interessa stare.
+
+394
+00:56:12,160 --> 00:56:21,360
+OK, questa cosa qua è generica, reparto, però tu potresti andare anche a specificarla sul singolo articolo, OK?
+
+395
+00:56:22,160 --> 00:56:28,680
+Perché potresti avere un articolo che fa parte magari del banco, magari non ce l'ho nel banco e non voglio che vada in cucina.
+
+396
+00:56:29,480 --> 00:56:33,440
+Perfetto, oke quindi nel singolo articolo puoi andare ulteriormente a specificare sta cosa.
+
+397
+00:56:34,160 --> 00:56:35,920
+Quindi andiamo ancora avanti.
+
+398
+00:56:35,920 --> 00:56:44,440
+Postazione dei comandi, i palmari, nulla di particolare, si gestiscono i palmari e si associano alle sale che devono vedere.
+
+399
+00:56:44,800 --> 00:56:47,000
+Statistiche e ristorazione è un mondo.
+
+400
+00:56:47,000 --> 00:56:51,120
+Qui possiamo entrarci quando ci abbiamo dei dati da vedere, perché adesso ovviamente non ci abbiamo niente.
+
+401
+00:56:52,160 --> 00:57:00,840
+Consumo ingrediente fa parte di questa, diciamo, mega mega galassia del magazzino della ristorazione.
+
+402
+00:57:01,120 --> 00:57:04,400
+Quindi quanto incidono gli ingredienti sul magazzino?
+
+403
+00:57:04,800 --> 00:57:05,600
+Report ancora.
+
+404
+00:57:05,600 --> 00:57:07,280
+Ascolta, ti posso dire una cosa?
+
+405
+00:57:08,080 --> 00:57:20,160
+Sì, ascolta, siccome poi alle 10 qua in questa sala devono entrare a fare un'altro corso, mi puoi far vedere veloce la configurazione del registratore di cassa?
+
+406
+00:57:20,160 --> 00:57:21,200
+Come abbinarlo?
+
+407
+00:57:22,240 --> 00:57:24,560
+Sì, e poi ti inserisci gli articoli.
+
+408
+00:57:24,800 --> 00:57:29,200
+Sì, e poi io mi e poi io magari questi giorni mi faccio tutto il coso del cliente.
+
+409
+00:57:29,920 --> 00:57:34,760
+OK, poi magari se vuoi, se va bene per voi ci risentiamo così vediamo il resto.
+
+410
+00:57:34,760 --> 00:57:41,080
+Sì, ci diamo un nuovo appuntamento, perché allora il registratore di password è semplice, io a chiudo il programma.
+
+411
+00:57:41,680 --> 00:57:57,120
+OK, tu quando ce l'hai in installazione Giuseppe, il sei allora sì, lo ricevi sì, lunedì sei OK, siamo un po' io venerdì non ci sono, no, nemmeno io.
+
+412
+00:57:57,440 --> 00:58:02,600
+Allora facciamo una cosa, adesso.
+
+413
+00:58:05,840 --> 00:58:09,480
+No, è lunedì sei e no, lunedì sei.
+
+414
+00:58:12,880 --> 00:58:17,440
+E perché domani, scusami, domani mattina.
+
+415
+00:58:19,400 --> 00:58:28,640
+Sì, possiamo risentire domani mattina e un'altra oretta a domani mattina facciamo un attimo, perfetto, allora qua e guarda, è facile, c'è il post punto INI.
+
+416
+00:58:30,440 --> 00:58:36,120
+Nel frattempo tu inserisci tutti gli articoli, le la le varianti le facciamo insieme, la composizione del panino, fallo tu.
+
+417
+00:58:36,720 --> 00:58:39,560
+Allora qua devi mettere l'indirizzo IP della stampante.
+
+418
+00:58:40,320 --> 00:58:44,200
+Sì, basta, non ti fa niente più e basta.
+
+419
+00:58:45,400 --> 00:58:50,800
+Basta, è fin troppo facile perché lasci COM zero, che vuol dire che va in IP?
+
+420
+00:58:50,800 --> 00:58:52,880
+No, cioè non c'è COM.
+
+421
+00:58:53,240 --> 00:59:01,680
+Tu vai in IP, metti dentro l'indirizzo IP, basta semplicemente che è già configurato, che è custom, quindi lui sa già che deve utilizzare i protocolli nativi di custom.
+
+422
+00:59:02,440 --> 00:59:07,600
+Pasquale ti ha fatto vedere che livello IVA le tabelle sono equiparate, quindi?
+
+423
+00:59:08,480 --> 00:59:11,120
+Sono già nate per custom, quindi non c'è da fare niente.
+
+424
+00:59:11,440 --> 00:59:17,200
+L'unica cosa, ma io non la farei mai, è toccare i tipi di pagamento perché anche lì abbiamo già tutto fatto.
+
+425
+00:59:17,440 --> 00:59:31,040
+Quindi a livello di configurazione tu te la fiscalizzi, gli fai l'intestazione e poi metti dentro l'i pe lì in post INI e vai, cioè veramente facile.
+
+426
+00:59:31,360 --> 00:59:40,560
+Allora vedi, vedi che qua già c'è la ci sono i tasti fatti qua sono entrato 12345, la schermata di vendita la personalizziamo domani insieme, no?
+
+427
+00:59:41,360 --> 00:59:43,360
+E c'hai anche le sale, la sala, vedi?
+
+428
+00:59:44,480 --> 00:59:50,360
+più o meno ti dico, io sono entrato questi ieri e ho visto più o meno come, quindi ho smanettato un po'.
+
+429
+00:59:51,320 --> 00:59:59,000
+tu devi, non ti preoccupare di fare opere distruttive perché non si fanno mai opere distruttive sul programma.
+
+430
+00:59:59,280 --> 01:00:16,000
+OK, però adesso inserisciti tutti gli articoli collegati ai reparti, poi se vuoi controllarti gli ingredienti, adesso c'abbiamo un'altra 5 minuti, ce l'abbiamo, ci sarei arrivato subito, vedi perché abbiamo gli ingredienti, vedi qua.
+
+431
+01:00:16,960 --> 01:00:25,360
+OK, OK, lui già c'ha tutto, due già c'ha tutti questi ingredienti precaplicati, quindi questo infatti per esempio comporre il panino.
+
+432
+01:00:25,360 --> 01:00:26,720
+Io c'ho tutti gli ingredienti qui.
+
+433
+01:00:27,200 --> 01:00:45,360
+Sì, però potrebbe, potresti avere un ingrediente che qua non c'è, lo devi aggiungere e lo aggiungo, non so perché qua non so, sembra che ci sia tutto, ma sì, ascolta, ma io poi qua gli faccio fare una schermata sulla cosa principale con gli ingredienti che servono a lui.
+
+434
+01:00:46,640 --> 01:00:53,040
+in modo che allora questi ingredienti qua, questi ingredienti qua non li ricercherà mai perché dopo gli abbiniamo agli articoli.
+
+435
+01:00:53,280 --> 01:00:55,600
+Questi sono gli ingredienti, i macroingredienti.
+
+436
+01:00:56,320 --> 01:01:06,360
+Poi quando vai nel singolo articolo qua panino classico ingredienti gli andiamo a far vedere sugli ingredienti che gli vogliamo far vedere.
+
+437
+01:01:07,520 --> 01:01:14,000
+OK, lì è solo se qualcuno gli chiede questo, cioè se lui non utilizza questo ingrediente
+
+438
+01:01:15,200 --> 01:01:20,240
+No, ti parlavo del panino, del panino, fai tu quello che hai visto, abbiamo visto all'inizio, no?
+
+439
+01:01:20,240 --> 01:01:24,000
+E lì dobbiamo creare, lì dobbiamo fare questo, perciò lo facciamo domani insieme.
+
+440
+01:01:24,000 --> 01:01:25,440
+Sarebbe il 7 ingredienti.
+
+441
+01:01:26,200 --> 01:01:31,800
+Facciamo c'è un esempio qua che è tipo pasta con tutte le paste che ci stanno dentro.
+
+442
+01:01:32,480 --> 01:01:34,400
+Qua dobbiamo fare tipo carni.
+
+443
+01:01:34,560 --> 01:01:37,280
+Tipo, cioè formaggi, tutti i formaggi.
+
+444
+01:01:37,360 --> 01:01:51,160
+Sì, fanno, sai, tipo come l'epoca, no, le fanno la metti la proteina, metti la verdura, metti bravo, dobbiamo fare le macro categorie, si chiamano 7 ingredienti, però 7 ingredienti sono collegati agli ingredienti.
+
+445
+01:01:51,440 --> 01:01:59,440
+Ti faccio un esempio, se questo cliente il bailest per esempio non ce l'ha, ma io le elimino, faccio così, gliela accorci, capito?
+
+446
+01:02:00,240 --> 01:02:05,920
+Cioè qua è per fare, cioè perché più o meno con la maggior parte di questi ingredienti sono in comune a tutti, no?
+
+447
+01:02:06,240 --> 01:02:20,400
+Quindi il software le mette di default, ma se il tuo cliente non c'ha il melone, tu lo cancelli, cioè l'accorci questa lista non mi sono spiegato, oppure ci clicchi due volte sopra e lo modifichi OK con qualche cosa che non hai trovato qua dentro.
+
+448
+01:02:20,760 --> 01:02:26,680
+Quindi tu che cosa devi fare adesso in questi oggi e così domani ci allineiamo.
+
+449
+01:02:27,120 --> 01:02:36,560
+Devi andare questa a tua discrezione o è uguale o vai in ristorazione, vai in pietanze e bevande e aggiungi qua gli articoli.
+
+450
+01:02:37,120 --> 01:02:53,280
+OK OK, quindi li aggiungi qua uno a uno, per esempio aggiungi un'altra pietanza, vado su bibita, aggiungo un'altra bibita, faccio acqua piccola, OK.
+
+451
+01:02:54,640 --> 01:03:00,960
+Ci metti il prezzo, ci mette le quantità, ci mette la gente, cioè tutto quello che ci deve mettere come riferimento.
+
+452
+01:03:01,280 --> 01:03:08,520
+La comanda già della te la impone il prezzo ce l'hai qua, quindi ci mette per esempio 0,50 centesimi.
+
+453
+01:03:08,800 --> 01:03:23,520
+Come vedi la le bevande sono diverse dalla dalle pietanze perché di alle pietanze di ti dà la possibilità di inserire gli ingredienti, cioè di farlo, ti fa costruire un articolo in maniera più strutturata con i tagli.
+
+454
+01:03:23,920 --> 01:03:29,240
+Quindi questo o lo fai di qua oppure vai di qua a crearli è la stessissima cosa.
+
+455
+01:03:30,800 --> 01:03:32,560
+Infatti zio, che cosa ho creato?
+
+456
+01:03:32,560 --> 01:03:33,200
+L'acqua?
+
+457
+01:03:36,000 --> 01:03:36,960
+Eccola qua, vedi?
+
+458
+01:03:37,840 --> 01:03:40,720
+OK, non cambia niente, o di qua o di là dove li trovi?
+
+459
+01:03:41,680 --> 01:03:47,120
+Sì, magari farlo di lì dove hai in generali è uguale per tutti.
+
+460
+01:03:47,360 --> 01:03:54,840
+No, sia retail che ristorazione, invece in ristorazione è solo nella pagina, appunto nella verticalizzazione della ristorazione.
+
+461
+01:03:55,000 --> 01:04:00,000
+L'unica differenza è quella, io io per dire, l'ho sempre fatto in generali, ma perché ero più abituato per il retail.
+
+462
+01:04:00,400 --> 01:04:12,760
+Vedi tu, pure io consiglio di farlo in generale, io ho fatto, io ho fatto quell'aggancio, poi vai nella ristorazione e fai quelle personalizzazioni che ti servono, okok.
+
+463
+01:04:13,360 --> 01:04:18,240
+Allora niente, ti lasciamo e ci aggiorniamo domani mattina.
+
+464
+01:04:18,640 --> 01:04:21,920
+Aspetta, Ivan, hai chiesto per il per l'immagine?
+
+465
+01:04:21,920 --> 01:04:40,600
+Sì, allora guarda, ce l'ho, nel senso che adesso è un po' di giga perché me l'ha girata Mazzoli, il commerciale e io ieri sera quindi ce l'ho, anzi aspetta perché sto cercando di scaricarla io è un Aragon Windows i tre Windows 11.
+
+466
+01:04:41,120 --> 01:04:49,840
+OK, perché poi quando gli ha spedito la chiavetta al passate, perché se tu me la mandi io faccio tutto nel suo PC, capito?
+
+467
+01:04:49,920 --> 01:05:03,840
+È chiaro, è chiaro, io attacco direttamente il suo PC, che qua fai tutto sul tuo PC, che qua fai tutto sul tuo PC, non ti preoccupare che dopo facciamo copia e incolla dopo che l'hai installate.
+
+468
+01:05:04,400 --> 01:05:06,120
+sì, immaginavo.
+
+469
+01:05:06,800 --> 01:05:10,600
+OK, allora OneDrive io la sto scaricando.
+
+470
+01:05:10,600 --> 01:05:18,200
+Dammi un attimo che magari l'ho già scaricata perché son son tanti giga, quindi io ti poi ti condivido il link mio perché sennò diventi matto.
+
+471
+01:05:18,920 --> 01:05:27,040
+Certo, infatti ci mette, ci mette un po' di tempo a scaricarla, però riprova, infatti mi si è bloccato.
+
+472
+01:05:27,600 --> 01:05:55,040
+Allora è un sì no ma io ce l'ho, sono 8,5 giga quindi prima me la devo scaricare io, poi ti mando il link di condivisione al mio così facciamo prima hai capito perché apposta è l'unica cosa che ti faccio no mi lo stavo facendo un'altra volta sì domani ti va bene un'altra volta alle 08:30 facciamo 08:30 09:30 poi dopo c'hanno pure webinar pomeriggio OK va bene così.
+
+473
+01:05:55,600 --> 01:05:57,240
+No, guarda che va benissimo pure.
+
