@@ -1,8 +1,28 @@
 ---
-title: "Configurazione rapida del registratore telematico"
-date: "2026-07-01"
-categoria: software Hyperetail
+title: Configurazione rapida del registratore telematico
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Collegamento rapido del registratore telematico Custom a Hyperetail tramite indirizzo IP con protocollo Custom
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 10
+prodotto_versione: "2026"
 protocollo: Custom
+keywords:
+  - registratore telematico
+  - RT
+  - indirizzo IP
+  - stampante fiscale
+  - protocollo Custom
+  - scontrino
+  - chiusura fiscale
+  - collegamento cassa
 ---
 
 # Configurazione rapida del registratore telematico

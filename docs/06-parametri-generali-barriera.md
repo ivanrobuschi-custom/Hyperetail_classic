@@ -1,7 +1,26 @@
 ---
-title: "Parametri generali e parametri di barriera"
-date: "2026-07-01"
-categoria: software Hyperetail
+title: Parametri generali e parametri di barriera
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Impostazione dei parametri generali, dei parametri di barriera, delle forme di pagamento e dei codici movimento in Hyperetail
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 6
+prodotto_versione: "2026"
+keywords:
+  - parametri generali
+  - parametri di barriera
+  - forme di pagamento
+  - codici movimento
+  - magazzino
+  - configurazione cassa
+  - parametri avanzati
 ---
 
 # Parametri generali e parametri di barriera

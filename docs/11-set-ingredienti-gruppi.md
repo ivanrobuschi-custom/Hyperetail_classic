@@ -1,7 +1,31 @@
 ---
-title: "Set ingredienti e gruppi di composizione"
-date: "2026-07-02"
-categoria: software Hyperetail
+title: Set ingredienti e gruppi di composizione
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Creazione dei set ingredienti e dei gruppi di composizione in Hyperetail con selezioni obbligatorie e aggiunte a pagamento (Frozen yogurt e Bubble)
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-02
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 11
+prodotto_versione: "2026"
+keywords:
+  - set ingredienti
+  - gruppi di composizione
+  - topping
+  - granelle
+  - gusti
+  - frozen yogurt
+  - bubble
+  - selezioni obbligatorie
+  - ingredienti a pagamento
+  - proponi gruppo
+  - max componenti selezionabili
+  - variazione prezzo
 ---
 
 # Set ingredienti e gruppi di composizione

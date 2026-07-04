@@ -7,9 +7,9 @@ categoria: software Hyperetail
 # Formazione Hyperetail: configurazione da zero
 
 Questo portale raccoglie i contenuti delle **due sessioni di formazione**
-Olin Demo Hyperetail (**1 e 2 luglio 2026**), in cui Ivan Robuschi e Pasquale
-Bianchetti (Custom S.p.A.) guidano Giuseppe nella configurazione completa di
-**Hyperetail** per un cliente reale del settore ristorazione (panineria/toast).
+In cui Ivan Robuschi e Pasquale
+Bianchetti (Pre Sales Custom S.p.A.) guidano i Partner nella configurazione completa di
+**Hyperetail** per un cliente reale del settore ristorazione (bar paninoteca con tavoli e gestione panini componibili).
 
 ## Obiettivo del percorso
 

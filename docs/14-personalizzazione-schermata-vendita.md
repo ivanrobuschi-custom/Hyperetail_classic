@@ -1,7 +1,30 @@
 ---
-title: "Personalizzazione della schermata di vendita"
-date: "2026-07-02"
-categoria: software Hyperetail
+title: Personalizzazione della schermata di vendita
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Personalizzazione della schermata di vendita di Hyperetail con forme di pagamento, gestione pre-conto e tasti funzione dedicati
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-02
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 14
+prodotto_versione: "2026"
+keywords:
+  - schermata di vendita
+  - tasti funzione
+  - forme di pagamento
+  - carta di credito
+  - pre-conto
+  - dettaglio scontrini emessi
+  - venduto prodotti
+  - chiusura fiscale
+  - listino prodotti
+  - preventivi
+  - personalizzazione pagina
 ---
 
 # Personalizzazione della schermata di vendita

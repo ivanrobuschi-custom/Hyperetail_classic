@@ -1,7 +1,28 @@
 ---
 title: "Ristorazione: portate, tipi bevanda e costruzione del menù"
-date: "2026-07-01"
-categoria: software Hyperetail
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Configurazione del modulo ristorazione di Hyperetail con portate, tipi bevanda e costruzione del menù per palmare
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 3
+prodotto_versione: "2026"
+keywords:
+  - modulo ristorazione
+  - portate
+  - tipi bevanda
+  - menù
+  - palmare
+  - clonazione reparti
+  - collegamento reparti
+  - comande
+  - Poldo Pocket
 ---
 
 # Ristorazione: portate, tipi bevanda e costruzione del menù

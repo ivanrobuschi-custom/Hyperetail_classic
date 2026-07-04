@@ -1,7 +1,26 @@
 ---
-title: "Anagrafica clienti e gestione listini"
-date: "2026-07-01"
-categoria: software Hyperetail
+title: Anagrafica clienti e gestione listini
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Gestione dell'anagrafica clienti, dei listini, delle maschere EAN e dei dati azienda in Hyperetail
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 5
+prodotto_versione: "2026"
+keywords:
+  - anagrafica clienti
+  - listini
+  - gestione listini
+  - maschere EAN
+  - dati azienda
+  - fatturazione
+  - prezzi personalizzati
 ---
 
 # Anagrafica clienti e gestione listini

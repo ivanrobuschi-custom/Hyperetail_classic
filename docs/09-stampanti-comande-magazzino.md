@@ -1,7 +1,28 @@
 ---
-title: "Stampanti comande e magazzino della ristorazione"
-date: "2026-07-01"
-categoria: software Hyperetail
+title: Stampanti comande e magazzino della ristorazione
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Configurazione delle stampanti comande, dei modelli di stampa e dell'instradamento delle comande al magazzino in Hyperetail
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 9
+prodotto_versione: "2026"
+keywords:
+  - stampanti comande
+  - postazioni comanda
+  - ePOS
+  - stampante di rete
+  - modelli di stampa
+  - magazzino
+  - scarico magazzino
+  - instradamento comande
+  - cucina
 ---
 
 # Stampanti comande e magazzino della ristorazione

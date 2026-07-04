@@ -1,7 +1,26 @@
 ---
-title: "Trasferimento della configurazione sul PC del cliente"
-date: "2026-07-02"
-categoria: software Hyperetail
+title: Trasferimento della configurazione sul PC del cliente
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Trasferimento della configurazione Hyperetail dal PC di laboratorio al PC definitivo del cliente tramite copia della cartella di installazione
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-02
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 15
+prodotto_versione: "2026"
+keywords:
+  - trasferimento configurazione
+  - installazione finale
+  - cartella Hyperetail
+  - copia configurazione
+  - PC cliente
+  - messa in produzione
+  - fiscalizzazione
 ---
 
 # Trasferimento della configurazione sul PC del cliente

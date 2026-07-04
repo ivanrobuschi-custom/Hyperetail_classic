@@ -1,7 +1,27 @@
 ---
-title: "Reparti e aliquote IVA"
-date: "2026-07-01"
-categoria: software Hyperetail
+title: Reparti e aliquote IVA
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Creazione e personalizzazione dei reparti merceologici e delle aliquote IVA in Hyperetail
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 2
+prodotto_versione: "2026"
+keywords:
+  - reparti
+  - aliquote IVA
+  - IVA 10%
+  - reparti di default
+  - codici reparto
+  - asporto
+  - personalizzazione reparti
+  - configurazione fiscale
 ---
 
 # Reparti e aliquote IVA

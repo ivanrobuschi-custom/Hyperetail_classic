@@ -1,7 +1,26 @@
 ---
 title: "Hyperside: il centro download dei moduli Hyperetail"
-date: "2026-07-01"
-categoria: software Hyperetail
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Utilizzo di Hyperside per il download e l'installazione dei moduli aggiuntivi dell'ecosistema Hyperetail
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 7
+prodotto_versione: "2026"
+keywords:
+  - Hyperside
+  - download moduli
+  - moduli aggiuntivi
+  - installazione moduli
+  - ricerca per nome
+  - HyperStore
+  - aggiornamenti
 ---
 
 # Hyperside: il centro download dei moduli Hyperetail

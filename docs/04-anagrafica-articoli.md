@@ -1,7 +1,27 @@
 ---
 title: "Anagrafica articoli: schermata semplificata e articoli avanzati"
-date: "2026-07-01"
-categoria: software Hyperetail
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Inserimento articoli in Hyperetail con la schermata semplificata e gestione degli articoli e listini avanzati
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 4
+prodotto_versione: "2026"
+keywords:
+  - anagrafica articoli
+  - articolo semplificato
+  - articoli avanzati
+  - listini avanzati
+  - immagini articolo
+  - prezzi
+  - EAN
+  - collegamento ristorazione
 ---
 
 # Anagrafica articoli: schermata semplificata e articoli avanzati

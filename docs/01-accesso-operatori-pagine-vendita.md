@@ -1,7 +1,29 @@
 ---
-title: "Codici di accesso, operatori e pagine di vendita"
-date: "2026-07-01"
-categoria: software Hyperetail
+title: Codici di accesso, operatori e pagine di vendita
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Configurazione dei codici di accesso, degli operatori e delle pagine di vendita POS in Hyperetail
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 1
+prodotto_versione: "2026"
+keywords:
+  - codici di accesso
+  - operatori
+  - password operatore
+  - pagine POS
+  - pagina di lavoro
+  - importazione pagine
+  - modelli pagina
+  - schermata di vendita
+  - amministrazione
+  - limitazioni operatore
 ---
 
 # Codici di accesso, operatori e pagine di vendita
@@ -28,8 +50,6 @@ L'associazione tra un operatore e la sua pagina di lavoro si definisce in
 Nell'esempio della demo, l'operatore **Amministratore** ha tutte le funzioni
 abilitate (sia in ristorazione che nelle funzioni speciali), ma la pagina di
 ingresso impostata per lui è quella di amministrazione.
-
-![Configurazione dell'operatore amministratore](assets/images/operatore_admin.png)
 
 L'operatore **Operatore 1**, invece, ha associata la **pagina base**, cioè una
 pagina di vendita diversa da quella dell'amministratore.

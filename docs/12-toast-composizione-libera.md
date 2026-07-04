@@ -1,7 +1,31 @@
 ---
-title: "Toast a composizione libera con prezzo a ingredienti"
-date: "2026-07-02"
-categoria: software Hyperetail
+title: Toast a composizione libera con prezzo a ingredienti
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Configurazione in Hyperetail di un articolo a composizione libera con prezzo costruito dagli ingredienti scelti dal cliente
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-02
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 12
+prodotto_versione: "2026"
+keywords:
+  - toast
+  - composizione libera
+  - prezzo a ingredienti
+  - pane
+  - proteine
+  - formaggi
+  - contorni
+  - salse
+  - set ingredienti
+  - no proteine
+  - massimo componenti
+  - articolo componibile
 ---
 
 # Toast a composizione libera

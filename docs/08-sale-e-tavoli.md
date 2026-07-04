@@ -1,7 +1,27 @@
 ---
-title: "Gestione sale e disegno dei tavoli"
-date: "2026-07-01"
-categoria: software Hyperetail
+title: Gestione sale e disegno dei tavoli
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Creazione delle sale e disegno grafico dei tavoli per la gestione di sala nel modulo ristorazione di Hyperetail
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 8
+prodotto_versione: "2026"
+keywords:
+  - sale
+  - tavoli
+  - disegno sala
+  - disegnatore
+  - gestione sala
+  - palmari
+  - ristorazione
+  - dimensioni sala
 ---
 
 # Gestione sale e disegno dei tavoli

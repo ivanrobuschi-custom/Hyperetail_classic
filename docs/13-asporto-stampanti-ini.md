@@ -1,7 +1,30 @@
 ---
-title: "Asporto, giornata di ristorazione e stampanti nel file INI"
-date: "2026-07-02"
-categoria: software Hyperetail
+title: Asporto, giornata di ristorazione e stampanti nel file INI
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Attivazione dell'asporto (take away) e configurazione delle stampanti non fiscali tramite il file Hyperetail.ini
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-02
+revisione: "1.0"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: guida-operativa
+sezione_ordine: 13
+prodotto_versione: "2026"
+keywords:
+  - asporto
+  - take away
+  - Hyperetail.ini
+  - NoFiscalPrinter
+  - QuotePrinter
+  - ReportPrinter
+  - ImmediateOrder
+  - pre-conto
+  - comande
+  - giornata ristorazione
+  - stampanti non fiscali
 ---
 
 # Asporto, giornata di ristorazione e stampanti (Hyperetail.ini)
