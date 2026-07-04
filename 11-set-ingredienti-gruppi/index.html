@@ -1,0 +1,1331 @@
+
+<!doctype html>
+<html lang="it" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="Custom S.p.A.">
+      
+      
+        <link rel="canonical" href="https://github.com/custom-spa/hyperetail-training.git/11-set-ingredienti-gruppi/">
+      
+      
+        <link rel="prev" href="../09-stampanti-comande-magazzino/">
+      
+      
+        <link rel="next" href="../12-toast-composizione-libera/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/icons/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Set ingredienti e gruppi di composizione - Hyperetail - Formazione Configurazione</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#set-ingredienti-e-gruppi-di-composizione" class="md-skip">
+          Vai al contenuto
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Intestazione">
+    <a href=".." title="Hyperetail - Formazione Configurazione" class="md-header__button md-logo" aria-label="Hyperetail - Formazione Configurazione" data-md-component="logo">
+      
+  <img src="../assets/icons/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Hyperetail - Formazione Configurazione
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Set ingredienti e gruppi di composizione
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cerca" placeholder="Cerca" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cerca">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Condividi" aria-label="Condividi" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Cancella" aria-label="Cancella" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inizializza la ricerca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../01-accesso-operatori-pagine-vendita/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Accesso e postazioni di lavoro
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../02-reparti-e-iva/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Configurazione anagrafiche
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../03-ristorazione-e-menu/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Modulo ristorazione
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../06-parametri-generali-barriera/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Parametri e configurazione cassa
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../07-moduli-hyperside/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Strumenti e moduli
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigazione" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Hyperetail - Formazione Configurazione" class="md-nav__button md-logo" aria-label="Hyperetail - Formazione Configurazione" data-md-component="logo">
+      
+  <img src="../assets/icons/logo.png" alt="logo">
+
+    </a>
+    Hyperetail - Formazione Configurazione
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../01-accesso-operatori-pagine-vendita/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accesso e postazioni di lavoro
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../02-reparti-e-iva/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configurazione anagrafiche
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo ristorazione
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo ristorazione
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-ristorazione-e-menu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Portate, bevande e menù
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-sale-e-tavoli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gestione sale e tavoli
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-stampanti-comande-magazzino/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stampanti comande e magazzino
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set ingredienti e gruppi di composizione
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set ingredienti e gruppi di composizione
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Indice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Indice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#creare-i-set-ingredienti" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creare i set ingredienti
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collegare-i-gruppi-alla-pietanza" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Collegare i gruppi alla pietanza
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comportamento-in-vendita" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comportamento in vendita
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comportamento in vendita">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#aggiunte-a-pagamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aggiunte a pagamento
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tasto-ingredienti-accanto-al-listino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tasto "Ingredienti" accanto al listino
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#correzioni-a-caldo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Correzioni a caldo
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12-toast-composizione-libera/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Toast a composizione libera
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../06-parametri-generali-barriera/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Parametri e configurazione cassa
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../07-moduli-hyperside/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strumenti e moduli
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Indice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Indice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#creare-i-set-ingredienti" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creare i set ingredienti
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collegare-i-gruppi-alla-pietanza" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Collegare i gruppi alla pietanza
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comportamento-in-vendita" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comportamento in vendita
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comportamento in vendita">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#aggiunte-a-pagamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aggiunte a pagamento
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tasto-ingredienti-accanto-al-listino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tasto "Ingredienti" accanto al listino
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#correzioni-a-caldo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Correzioni a caldo
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigazione" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../03-ristorazione-e-menu/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Modulo ristorazione
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="set-ingredienti-e-gruppi-di-composizione">Set ingredienti e gruppi di composizione</h1>
+<p>Questa sezione riprende la <strong>seconda sessione di formazione</strong> (2 luglio 2026)
+e mostra come gestire articoli con selezioni obbligatorie di ingredienti,
+usando come esempio i <strong>Frozen yogurt</strong> (topping + granella) e i
+<strong>Bubble</strong> (topping + granella + gusto).</p>
+<h2 id="creare-i-set-ingredienti">Creare i set ingredienti</h2>
+<p>Il primo passo è creare le macro-categorie di ingredienti. In
+<strong>Ristorazione → Set ingredienti</strong>, fare <strong>Aggiungi</strong> e creare un set per
+ogni famiglia di scelta:</p>
+<ol>
+<li><strong>Topping</strong> — creme (pistacchio, nocciola, Lotus, caffè, caramello,
+   cioccolato bianco, ecc.);</li>
+<li><strong>Granelle</strong> — granella di pistacchio, di nocciola, wafer, meringhe;</li>
+<li><strong>Gusti</strong> (solo per i Bubble) — i gusti disponibili.</li>
+</ol>
+<p>Gli ingredienti disponibili compaiono nell'elenco a sinistra: selezionarli e
+spostarli a destra per includerli nel set.</p>
+<p><img alt="Creazione del set ingredienti Topping" src="../assets/images/set_ingredienti_topping.png" /></p>
+<div class="admonition tip">
+<p class="admonition-title">Manutenzione futura</p>
+<p>Una volta collegati i set alle pietanze, per aggiungere o togliere un
+ingrediente <strong>si interviene solo nel set</strong> (Set ingredienti), senza
+toccare più i singoli articoli.</p>
+</div>
+<h2 id="collegare-i-gruppi-alla-pietanza">Collegare i gruppi alla pietanza</h2>
+<p>Andare in <strong>Ristorazione → Pietanze</strong>, selezionare l'articolo (es. Frozen
+regular), entrare in <strong>Ingredienti</strong> e usare <strong>Aggiungi gruppo</strong>. Nella
+finestra <em>Dettaglio gruppo composizione</em> impostare per ciascun gruppo:</p>
+<table>
+<thead>
+<tr>
+<th>Impostazione</th>
+<th>Valore per il Frozen</th>
+<th>Significato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Proponi gruppo composizione</strong></td>
+<td>attivo</td>
+<td>a ogni vendita il programma propone la scelta</td>
+</tr>
+<tr>
+<td><strong>Max componenti selezionabili</strong></td>
+<td>1</td>
+<td>massimo una crema / una granella inclusa nel prezzo</td>
+</tr>
+<tr>
+<td><strong>Var. Prezzo</strong></td>
+<td>0,00</td>
+<td>le selezioni incluse non aggiungono costo</td>
+</tr>
+<tr>
+<td><strong>Segue la pietanza</strong></td>
+<td>attivo</td>
+<td>in comanda la selezione viene stampata dopo la pietanza</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Dettaglio gruppo composizione del set Topping" src="../assets/images/gruppo_composizione_topping.png" /></p>
+<p>Ripetere l'operazione per il gruppo <strong>Granelle</strong>. Per i <strong>Bubble</strong> i gruppi
+da collegare sono tre: topping, granella e gusto, tutti con massimo una
+selezione e proposta obbligatoria.</p>
+<div class="admonition note">
+<p class="admonition-title">Foto di riferimento</p>
+<p>Durante la sessione è stato suggerito di salvarsi uno screenshot della
+finestra del gruppo configurato, da usare come riferimento quando si
+configurano gli articoli rimanenti.</p>
+</div>
+<p><img alt="Finestra di riferimento del gruppo configurato" src="../assets/images/riferimento_gruppo_frozen.png" /></p>
+<h2 id="comportamento-in-vendita">Comportamento in vendita</h2>
+<p>In cassa, toccando l'articolo il programma <strong>richiede automaticamente</strong> le
+selezioni obbligatorie: massimo una crema e massimo una granella, incluse
+nel prezzo.</p>
+<p><img alt="Selezione obbligatoria del topping in vendita" src="../assets/images/vendita_selezione_obbligatoria.png" /></p>
+<h3 id="aggiunte-a-pagamento">Aggiunte a pagamento</h3>
+<p>Se il cliente vuole un ingrediente extra (es. una seconda crema a 0,50 €),
+si tocca la riga dell'articolo nello scontrino e si aggiunge l'ingrediente
+come <strong>opzionale a pagamento</strong>.</p>
+<p><img alt="Aggiunta di una crema extra a pagamento" src="../assets/images/aggiunta_ingrediente_pagamento.png" /></p>
+<div class="admonition tip">
+<p class="admonition-title">Il programma auto-impara</p>
+<p>Le aggiunte fatte in cassa vengono <strong>memorizzate</strong>: alla vendita
+successiva l'ingrediente extra compare già nell'elenco e basta
+spuntarlo. In alternativa è possibile preparare in anticipo gli
+ingredienti a pagamento in <strong>Ristorazione → Pietanze → Ingredienti</strong>,
+assegnando a ciascuno la variazione di prezzo (es. 0,50 €).</p>
+</div>
+<p><img alt="Ingredienti extra preparati con prezzo" src="../assets/images/ingredienti_prezzi_frozen.png" /></p>
+<h3 id="tasto-ingredienti-accanto-al-listino">Tasto "Ingredienti" accanto al listino</h3>
+<p>In basso a sinistra nella schermata di vendita è disponibile il tasto
+<strong>Ingredienti / Messaggi</strong>: aprendolo si interviene direttamente
+sull'<strong>ultimo articolo selezionato</strong> senza passare dalle finestre di
+selezione. Per intervenire su un articolo specifico dello scontrino,
+toccare prima la riga corrispondente.</p>
+<p><img alt="Pagina Ingredienti-Messaggi dalla schermata di vendita" src="../assets/images/pagina_ingredienti_messaggi.png" /></p>
+<h2 id="correzioni-a-caldo">Correzioni a caldo</h2>
+<p>Se il nome dell'articolo in vendita mostra suffissi indesiderati generati
+dalle selezioni, rientrare nell'articolo e correggere subito il nome: le
+correzioni vanno fatte "a caldo", per non dimenticarle.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Torna su
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Piede" >
+        
+          
+          <a href="../09-stampanti-comande-magazzino/" class="md-footer__link md-footer__link--prev" aria-label="Precedente: Stampanti comande e magazzino">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Precedente
+              </span>
+              <div class="md-ellipsis">
+                Stampanti comande e magazzino
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../12-toast-composizione-libera/" class="md-footer__link md-footer__link--next" aria-label="Successivo: Toast a composizione libera">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Successivo
+              </span>
+              <div class="md-ellipsis">
+                Toast a composizione libera
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright Custom S.p.A 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.instant.prefetch", "navigation.instant.preview", "navigation.instant.progress", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.path", "navigation.sections", "navigation.prune", "navigation.indexes", "navigation.top", "search.suggest", "search.highlight", "search.share", "navigation.footer"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiato", "clipboard.copy": "Copia", "search.result.more.one": "1 altro in questa pagina", "search.result.more.other": "# altri in questa pagina", "search.result.none": "Nessun documento trovato", "search.result.one": "1 documento trovato", "search.result.other": "# documenti trovati", "search.result.placeholder": "Scrivi per iniziare a cercare", "search.result.term.missing": "Non presente", "select.version": "Seleziona la versione"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
