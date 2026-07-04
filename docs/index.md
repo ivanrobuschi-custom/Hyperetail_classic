@@ -1,7 +1,27 @@
 ---
-title: "Formazione Hyperetail - Configurazione da zero"
-date: "2026-07-01"
-categoria: software Hyperetail
+title: Formazione Hyperetail - Configurazione da zero
+tipologia: software
+nome: Hyperetail
+produttore: Custom S.p.A.
+argomento: Panoramica del corso di configurazione completa di Hyperetail per la ristorazione, dalle anagrafiche al registratore telematico
+autore: Robuschi Ivan
+documento_destinato_a: partner
+data_creazione: 2026-07-01
+revisione: "1.1"
+lingua: it
+livello_corso: level_1
+tipo_contenuto: panoramica-corso
+sezione_ordine: 0
+prodotto_versione: "2026"
+keywords:
+  - formazione
+  - corso
+  - configurazione da zero
+  - ristorazione
+  - panineria
+  - Hyperetail
+  - percorso formativo
+  - indice corso
 ---
 
 # Formazione Hyperetail: configurazione da zero
